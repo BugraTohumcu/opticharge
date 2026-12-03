@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opticharge"
+version = "0.1.0"
+description = "Finds optimal electric charging station locations using OSMnx."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "osmnx>=1.9.0",
+    "networkx>=3.0",
+    "geopandas>=0.14.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "scipy>=1.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

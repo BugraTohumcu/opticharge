@@ -1,0 +1,10 @@
+# ve
+.venv
+*.egg-info
+
+# py
+__pycache__/
+
+# editor & os
+.vscode/
+.DS_STORE

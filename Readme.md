@@ -1,0 +1,1 @@
+<h1 align = "center">Opticharge - Finds Optimal Charging Station Locations</h1>
