@@ -2,8 +2,10 @@
 .venv
 *.egg-info
 
-# py
+# cache
 __pycache__/
+cache
+.pytest_cache
 
 # editor & os
 .vscode/
