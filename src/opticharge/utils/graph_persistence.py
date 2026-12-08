@@ -17,3 +17,9 @@ def graph_to_xlsx(g, drop_geometry = True):
     drop_col = ["geometry"] if drop_geometry else []
     nodes_gdf.drop(columns=drop_col).to_excel(dest_node_summary, index=False)
     edges_gdf.drop(columns=drop_col).to_excel(dest_edge_summary, index=False)
+
+def graph_to_graphml(g):
+    cwd = os.getcwd()
+
+    dest = os.path.join(cwd, data_dir_name, "scored_network.graphml")
+    ox.save_graphml(g, filepath=dest)
