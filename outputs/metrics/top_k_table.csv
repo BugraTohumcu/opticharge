@@ -1,0 +1,31 @@
+metric,rank,node_id,value,street
+degree,1,3132955913,0.0036968576709796672,
+degree,2,4564801578,0.0036968576709796672,"Niyazi Güler Sokağı, Edincik Kurtuluş Caddesi, Fabrika Yeni Sokağı"
+degree,3,11136756849,0.0036968576709796672,9161 Sokak
+degree,4,2584200665,0.0033271719038817003,"Nato Caddesi, 2142 Sokak, Atatürk Caddesi"
+degree,5,313049127,0.0029574861367837337,"16009 Sokak, Ziraat Bahçesi Yolu Sokağı, Mehmetçik Caddesi, 16002 Sokak"
+degree,6,662084120,0.0029574861367837337,"Esentepe Caddesi, Ayyıldız Tepe Caddesi"
+degree,7,1452066614,0.0029574861367837337,"Yenisığırcı 9 Sokak, Yenisığırcı 12 Sokak"
+degree,8,1452066629,0.0029574861367837337,"Yenisığırcı 7 Sokak, Yenisığırcı 12 Sokak"
+degree,9,1452066722,0.0029574861367837337,
+degree,10,1452067033,0.0029574861367837337,"Doğruca 22 Sokak, Yenisığırcı-Doğruca Yolu, Yenisığırcı 11 Sokak, Yenisığırcı 9 Sokak"
+betweenness,1,1452068168,0.3094362838924193,"Doğruca Yolu, Bandırma-Balıkesir Karayolu Caddesi, Ömerli Yolu"
+betweenness,2,1452068167,0.25760371435758894,"Doğruca Yolu, Bandırma-Balıkesir Karayolu Caddesi"
+betweenness,3,168469873,0.21781054151308665,"Gönen Karayolu Caddesi, Erdek Caddesi"
+betweenness,4,1776495812,0.21283249844141355,"Atatürk Caddesi, Nato Caddesi"
+betweenness,5,13430215223,0.21283249844141355,"Nato Caddesi, Atatürk Caddesi"
+betweenness,6,1591613031,0.2124559767688589,"Atatürk Caddesi, Nato Caddesi"
+betweenness,7,6939607596,0.20908874645900097,"Atatürk Caddesi, Atatürk Caddesi Yanyolu, 2124 Sokak, Bandırma-Balıkesir Karayolu Caddesi"
+betweenness,8,13418922775,0.20905880519310066,"Bandırma-Balıkesir Karayolu Caddesi, 2124 Sokak"
+betweenness,9,3367777352,0.20834212886502096,"Nato Caddesi, Atatürk Caddesi"
+betweenness,10,3367636917,0.20813664154699274,"Bandırma-Balıkesir Karayolu Caddesi, Küçük Sanayi Sitesi 3 No'lu Giriş"
+closeness,1,9004996420,0.0016450791581746032,Bandırma Kavşağı
+closeness,2,3367823423,0.0016447586352158234,"Korozman Caddesi, Bandırma Kavşağı"
+closeness,3,9024517371,0.0016426843365542944,"Bandırma Kavşağı, Korozman Caddesi"
+closeness,4,3367821518,0.0016397260429727779,"Atatürk Caddesi, Bandırma Kavşağı"
+closeness,5,4335098283,0.0016388729236814998,Korozman Caddesi
+closeness,6,1776495812,0.0016333166886935426,"Atatürk Caddesi, Nato Caddesi"
+closeness,7,13430215223,0.0016296606926329723,"Nato Caddesi, Atatürk Caddesi"
+closeness,8,1591613031,0.0016292304339567683,"Atatürk Caddesi, Nato Caddesi"
+closeness,9,2926241334,0.0016278813492974756,"Atatürk Caddesi, Celal Atik Caddesi"
+closeness,10,3367777352,0.0016278519661455325,"Nato Caddesi, Atatürk Caddesi"
