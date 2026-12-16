@@ -38,7 +38,7 @@ Bandırma'nın yol ağını yönlü ve ağırlıklı bir graph olarak modelleyip
 
 ## Kararlar
 
-Bu tablodaki kararlar handoff'tan ve bu konuşmadan geliyor. "(öneri)" diye işaretlenenler Claude'un önerisi, ekip değiştirebilir.
+Bu tablodaki kararlar handoff'tan ve bu konuşmadan geliyor. "(öneri)" diye işaretlenenler öneridir, ekip değiştirebilir.
 
 | Konu | Karar |
 |---|---|

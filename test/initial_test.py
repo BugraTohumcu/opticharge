@@ -1,4 +1,4 @@
 import pytest
 
-def initial_test():
+def test_initial():
     assert 1 == 1

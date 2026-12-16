@@ -10,3 +10,7 @@ cache
 # editor & os
 .vscode/
 .DS_STORE
+data/raw/*.tif
+data/raw/*.json
+outputs/maps/
+data/raw/*.csv
