@@ -33,7 +33,7 @@ POI_WEIGHTS = {"supermarket": 3, "parking": 3, "hospital": 2, "fuel": 2, "school
 BUFFER_M = 300
 
 # --- Population (Meta 2020 point CSV: lat, lon, population) ---
-POPULATION_CSV = DATA_RAW / "bandirma_pop_meta_2020.csv"
+POPULATION_CSV = DATA_RAW / "bandirma_pop_meta_2020_ilce.csv"
 
 # --- Scoring ---
 WEIGHT_SCHEMES = {

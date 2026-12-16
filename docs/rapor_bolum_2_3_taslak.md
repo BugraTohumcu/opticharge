@@ -24,13 +24,13 @@ Bandırma'ya indirgeme: adreste "Bandırma / Balıkesir" geçen 24 kayıt kaldı
 > **Not (ekip kararı gerek):** Plan ~20 tekil node bekliyordu; geçici graph ile 15 çıktı. Beş halka açık kayıt 300 m'den uzak (ŞRJ/22253: 573 m, 22254: 359 m, 6633: 811 m, 19632: 301 m, 20522: 329 m). Senaryo A'da p = 15 olur ya da `SNAP_MAX_M` 850 m'ye çıkarılır. T1'in kesin graph'ıyla yeniden kontrol edilecek.
 
 ### 2.3 Nüfus (Meta, High Resolution Population Density Maps)
-Kaynak: Meta Data for Good, High Resolution Population Density Maps, Türkiye 2020, HDX (CC BY 4.0). Plandaki WorldPop'un dosya sunucusuna erişilemediği için bu kaynak kullanıldı. Veri, Türkiye'yi yaklaşık 30 m'lik karelere bölüp her karedeki tahmini kişi sayısını verir. Bandırma için kesilen dosya (`bandirma_pop_meta_2020.csv`: lat, lon, population) 31.994 nokta ve 143.375 kişi içerir.
+Kaynak: Meta Data for Good, High Resolution Population Density Maps, Türkiye 2020, HDX (CC BY 4.0). Plandaki WorldPop'un dosya sunucusuna erişilemediği için bu kaynak kullanıldı. Veri, Türkiye'yi yaklaşık 30 m'lik karelere bölüp her karedeki tahmini kişi sayısını verir. Bandırma ilçe poligonuyla kesilen dosya (`bandirma_pop_meta_2020_ilce.csv`: lat, lon, population) 33.547 nokta ve 155.462 kişi içerir.
 
-Yol ağının dışındaki nüfusun kenardaki düğümlere yazılmaması için düğümlerin dışbükey zarfı + 300 m dışında kalan noktalar atıldı (EPSG:32635). Kalan: 26.788 nokta, 130.939 kişi.
+Yol ağının dışındaki nüfusun kenardaki düğümlere yazılmaması için düğümlerin dışbükey zarfı + 300 m dışında kalan noktalar atıldı (EPSG:32635). Kalan: 32.623 nokta, 152.955 kişi.
 
-İki ayrı nüfus değişkeni vardır: `population` (düğüm çevresindeki 300 m içindeki toplam, sadece skorda; daireler çakıştığı için aynı kişi birkaç düğümde sayılır) ve `demand_pop` (her nokta en yakın tek düğüme atanır, toplamı kırpılmış noktaların toplamına eşittir: 130.939; optimizasyonda talep olarak kullanılır).
+İki ayrı nüfus değişkeni vardır: `population` (düğüm çevresindeki 300 m içindeki toplam, sadece skorda; daireler çakıştığı için aynı kişi birkaç düğümde sayılır) ve `demand_pop` (her nokta en yakın tek düğüme atanır, toplamı kırpılmış noktaların toplamına eşittir: 152.955; optimizasyonda talep olarak kullanılır).
 
-Sağlama: TÜİK ADNKS 2025 Bandırma ilçe nüfusu 169.476'dır (basın aktarımı). `demand_pop` toplamı (130.939) bunun %77'sidir. Farkın bir nedeni verinin 2020 tahmini olmasıdır; bir diğeri kullanılan CSV'nin kesim kutusunun (boylam 27,80–28,15; enlem 40,25–40,42) ilçenin tamamını (27,62–28,24; 40,10–40,40) kapsamamasıdır. Aynı kaynak ilçe poligonuyla kesildiğinde ilçe içi toplam 155.462, `demand_pop` 152.955 çıkar (%90). `[KARAR BEKLİYOR: hangi kesim kullanılacak]`
+Sağlama: TÜİK ADNKS 2025 Bandırma ilçe nüfusu 169.476'dır (basın aktarımı). `demand_pop` toplamı (152.955) bunun %90'ıdır. Fark, verinin 2020 tahmini olmasından ve yol ağı çevresi dışında kalan noktaların atılmasından kaynaklanabilir. Veri TÜİK'e göre ölçeklenmemiştir.
 
 ## 3. Ağ modeli ve temel metrikler
 
