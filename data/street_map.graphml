@@ -21902,8 +21902,8 @@
       <data key="d13">[1538477798, 1215875775]</data>
       <data key="d14">trunk</data>
       <data key="d15">2</data>
-      <data key="d16">['90', '110']</data>
-      <data key="d17">['Gönen Karayolu Caddesi', 'Çanakkale - Bursa Yolu']</data>
+      <data key="d16">['110', '90']</data>
+      <data key="d17">['Çanakkale - Bursa Yolu', 'Gönen Karayolu Caddesi']</data>
       <data key="d18">True</data>
       <data key="d19">D200-03</data>
       <data key="d20">False</data>
@@ -22086,7 +22086,7 @@
       <data key="d13">[785040089, 1244047619]</data>
       <data key="d14">primary</data>
       <data key="d15">2</data>
-      <data key="d17">['9189 Cadde', 'Erdek Caddesi']</data>
+      <data key="d17">['Erdek Caddesi', '9189 Cadde']</data>
       <data key="d18">False</data>
       <data key="d19">10-09</data>
       <data key="d20">False</data>
@@ -22796,7 +22796,7 @@
     <edge source="1452067092" target="12744536693" id="0">
       <data key="d13">[131975355, 1376451870]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Yenisığırcı 1 Sokak', 'Doğruca 22 Sokak']</data>
+      <data key="d17">['Doğruca 22 Sokak', 'Yenisığırcı 1 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">408.0275662368796</data>
@@ -22944,7 +22944,7 @@
     <edge source="1452068096" target="10076488812" id="0">
       <data key="d13">[131975312, 131975305, 1240970514, 1411865599]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Doğruca 17 Sokak', 'Doğruca Yolu']</data>
+      <data key="d17">['Doğruca Yolu', 'Doğruca 17 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">1500.8671960461631</data>
@@ -23748,7 +23748,7 @@
       <data key="d14">tertiary</data>
       <data key="d15">2</data>
       <data key="d16">40</data>
-      <data key="d17">['15033 Sokak', 'Vecihibey Caddesi']</data>
+      <data key="d17">['Vecihibey Caddesi', '15033 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">981.8894438279083</data>
@@ -23780,7 +23780,7 @@
       <data key="d13">[1185835476, 145356765, 1465118895]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['Livatya Caddesi', 'Lale Bayır Caddesi']</data>
+      <data key="d17">['Lale Bayır Caddesi', 'Livatya Caddesi']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">234.61726727735694</data>
@@ -23790,7 +23790,7 @@
       <data key="d13">[1185835476, 145356765, 1465118895]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['Livatya Caddesi', 'Lale Bayır Caddesi']</data>
+      <data key="d17">['Lale Bayır Caddesi', 'Livatya Caddesi']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">234.61726727735692</data>
@@ -24744,7 +24744,7 @@
       <data key="d14">trunk</data>
       <data key="d15">2</data>
       <data key="d16">90</data>
-      <data key="d17">['Gönen Karayolu Caddesi', 'Atatürk Caddesi']</data>
+      <data key="d17">['Atatürk Caddesi', 'Gönen Karayolu Caddesi']</data>
       <data key="d18">True</data>
       <data key="d19">D200-03</data>
       <data key="d20">False</data>
@@ -24892,7 +24892,7 @@
     <edge source="1591665233" target="4440830380" id="0">
       <data key="d13">[507970554, 1241495132]</data>
       <data key="d14">residential</data>
-      <data key="d17">['17025 Sokak', 'Şehit Cengiz Karabıyık Caddesi']</data>
+      <data key="d17">['Şehit Cengiz Karabıyık Caddesi', '17025 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">250.08543341533556</data>
@@ -27621,7 +27621,7 @@
       <data key="d13">[1410936865, 1448014867]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['Bentbaşı Caddesi', '8001 Sokak']</data>
+      <data key="d17">['8001 Sokak', 'Bentbaşı Caddesi']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">58.08384926103451</data>
@@ -28589,7 +28589,7 @@
       <data key="d13">[828910804, 207022631]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['1000 Sokak', 'Kırkmerdiven Sokağı']</data>
+      <data key="d17">['Kırkmerdiven Sokağı', '1000 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">171.14024125209292</data>
@@ -29236,7 +29236,7 @@
       <data key="d15">2</data>
       <data key="d17">İsmet İnönü Caddesi</data>
       <data key="d18">False</data>
-      <data key="d26">['8.25', '15']</data>
+      <data key="d26">['15', '8.25']</data>
       <data key="d20">False</data>
       <data key="d21">45.633030319517324</data>
       <data key="d22">LINESTRING (27.9754842 40.3567391, 27.9755719 40.3567955, 27.9756952 40.3568747, 27.975872 40.3569817, 27.9759008 40.3569991)</data>
@@ -29491,7 +29491,7 @@
       <data key="d13">[1113746713, 207022635]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['Hasan Şenözen Sokağı', 'Eser Sokağı']</data>
+      <data key="d17">['Eser Sokağı', 'Hasan Şenözen Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">225.1991308186893</data>
@@ -29638,7 +29638,7 @@
       <data key="d13">[796580105, 1239630373]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['Halil Özümit Sokağı', 'Şehit Şenkon Sokağı']</data>
+      <data key="d17">['Şehit Şenkon Sokağı', 'Halil Özümit Sokağı']</data>
       <data key="d18">True</data>
       <data key="d20">False</data>
       <data key="d21">184.3439713849611</data>
@@ -31023,7 +31023,7 @@
     <edge source="2285828367" target="10798044008" id="0">
       <data key="d13">[236132962, 1546064644]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Yeniyenice-Dedeoba Yolu', 'Yeniyenice Yolu']</data>
+      <data key="d17">['Yeniyenice Yolu', 'Yeniyenice-Dedeoba Yolu']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">89.40398950056804</data>
@@ -33273,7 +33273,7 @@
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">6492.601047420244</data>
-      <data key="d17">['Karabayır Sokağı', '9129 Sokak']</data>
+      <data key="d17">['9129 Sokak', 'Karabayır Sokağı']</data>
       <data key="d22">LINESTRING (27.8101989 40.3318629, 27.8108701 40.3319311, 27.811445 40.3319915, 27.811686 40.3320361, 27.8118753 40.3321043, 27.8120612 40.332225, 27.8121645 40.3323352, 27.8122058 40.33249, 27.8122781 40.3329519, 27.8123882 40.333091, 27.8127463 40.333419, 27.813032 40.3337496, 27.8133527 40.3342083, 27.8134218 40.3343818, 27.8135641 40.3347909, 27.8136779 40.3349458, 27.8138853 40.3351504, 27.8145398 40.335609, 27.8147227 40.335733, 27.8148406 40.3358631, 27.8150642 40.3362815, 27.8151049 40.33639, 27.8151293 40.3366472, 27.8151984 40.3367742, 27.8155196 40.3370314, 27.815918 40.3373382, 27.8161091 40.3374126, 27.8164506 40.3375056, 27.8165685 40.3375613, 27.816914 40.3378402, 27.8170604 40.3379053, 27.8172433 40.3379642, 27.818093 40.3381997, 27.8183532 40.3383268, 27.8185524 40.3384569, 27.8187801 40.3385654, 27.8189996 40.3386243, 27.8191948 40.338649, 27.8193249 40.3386212, 27.8194671 40.3385344, 27.8196176 40.3382865, 27.8197233 40.3380045, 27.8196989 40.3377938, 27.8197029 40.3375799, 27.8197436 40.3373816, 27.8199103 40.3369106, 27.8199022 40.3367432, 27.8197924 40.3364705, 27.8196338 40.3361792, 27.8195729 40.336015, 27.8195241 40.3356896, 27.8194671 40.3355842, 27.8191636 40.3352524, 27.8187841 40.3348374, 27.8187354 40.3347134, 27.8187028 40.3345182, 27.8186744 40.3343198, 27.8185809 40.3340781, 27.8184142 40.3338209, 27.8182922 40.3336288, 27.8181255 40.3333095, 27.8180768 40.3331546, 27.8180036 40.3330492, 27.8178735 40.3329439, 27.8176865 40.3327734, 27.8175239 40.3325813, 27.8173612 40.3323829, 27.8173287 40.3322156, 27.8173694 40.3321257, 27.8175239 40.3320234, 27.8177312 40.3319397, 27.8179589 40.3318902, 27.8182475 40.3319088, 27.8185565 40.3319707, 27.8187313 40.3320544, 27.8188899 40.3321908, 27.8190972 40.3324294, 27.8193371 40.3327207, 27.8195647 40.3329067, 27.8201949 40.3332848, 27.8206136 40.333604, 27.8209284 40.333801, 27.8211137 40.333917, 27.8213535 40.3340099, 27.821569 40.334013, 27.8218454 40.3339449, 27.822313 40.3337992, 27.8224959 40.3337744, 27.8226585 40.3337713, 27.8228293 40.3337961, 27.8228882 40.3334672, 27.8228992 40.333406, 27.8231674 40.3331034, 27.8234571 40.3327681, 27.8235215 40.3324573, 27.8234356 40.3318276, 27.8234356 40.3311569, 27.8235322 40.3308952, 27.8237039 40.3306335, 27.8237682 40.3302654, 27.8235751 40.329971, 27.8234981 40.3299087, 27.8232211 40.3296847, 27.8228026 40.3294066, 27.8225773 40.3290713, 27.8223842 40.3288096, 27.8222571 40.3286556, 27.8222018 40.3285887, 27.8217965 40.3282059, 27.8214391 40.3279945, 27.8212481 40.3277409, 27.821094 40.3273509, 27.8210632 40.3271677, 27.8211864 40.3269986, 27.8211988 40.3268671, 27.8211495 40.3267261, 27.8210755 40.326604, 27.8210262 40.3263174, 27.8208907 40.325998, 27.8207824 40.3258092, 27.8206116 40.3256077, 27.8205262 40.325335, 27.8204043 40.3249135, 27.8203799 40.3247616, 27.820384 40.3246376, 27.820449 40.3245384, 27.820636 40.3244609, 27.8209816 40.3243463, 27.8213678 40.3241665, 27.8216646 40.3242192, 27.8221646 40.3242781, 27.822559 40.3242471, 27.8227663 40.3241324, 27.8231281 40.3238038, 27.8235184 40.323528, 27.8236493 40.3234565, 27.8238193 40.3233637, 27.824364 40.3232335, 27.824982 40.3230414, 27.8253845 40.3229329, 27.825791 40.3227469, 27.8260715 40.3225206, 27.8265106 40.3222169, 27.8267952 40.3220929, 27.8271042 40.3220278, 27.8276164 40.3219906, 27.8280596 40.3220185, 27.8286612 40.3220526, 27.8295963 40.3221332, 27.8302508 40.3222138, 27.8308159 40.3222262, 27.8313688 40.3221487, 27.8319949 40.3220154, 27.8325804 40.3217922, 27.8330601 40.3215226, 27.8336171 40.3211382, 27.8343082 40.3207941, 27.8344531 40.3207272, 27.8349058 40.3205183, 27.8354262 40.3203726, 27.8357311 40.3203168, 27.8359466 40.3203199, 27.8361539 40.3204067, 27.8363206 40.320633, 27.8365564 40.3208468, 27.8368125 40.3209088, 27.8369509 40.3209011, 27.8372001 40.3208872, 27.8377168 40.3207091, 27.8384365 40.3205592, 27.8391323 40.3207408, 27.8397278 40.3209526, 27.840057 40.3210452, 27.8402251 40.3210684, 27.8404166 40.3210755, 27.840601 40.321063, 27.8408906 40.321006, 27.8413506 40.3208957, 27.8423056 40.3206215, 27.8430528 40.3204096, 27.8436903 40.3202281, 27.8443417 40.3200803, 27.8450282 40.3199236, 27.8453948 40.319872, 27.8456843 40.3198631, 27.8459505 40.3198898, 27.8461366 40.3199219, 27.8462494 40.3199414, 27.8463314 40.3199602, 27.8469499 40.3201017, 27.8479563 40.3203331, 27.8484033 40.3204496, 27.8484986 40.3204744, 27.8486054 40.3205022, 27.8489744 40.3206286, 27.8495114 40.3208031, 27.8497145 40.3208529, 27.8498733 40.3208565, 27.8500438 40.3208547, 27.8502236 40.3208209, 27.8503919 40.3207866, 27.8505505 40.3207337, 27.8506556 40.320739, 27.8507857 40.3207774)</data>
     </edge>
     <edge source="2455313511" target="4841679720" id="0">
@@ -33310,7 +33310,7 @@
     </edge>
     <edge source="2455313735" target="4841680645" id="0">
       <data key="d13">[1244004611, 492117999]</data>
-      <data key="d14">['residential', 'tertiary']</data>
+      <data key="d14">['tertiary', 'residential']</data>
       <data key="d17">['Bahçe Sokağı', 'Kadıbağı Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
@@ -33554,7 +33554,7 @@
       <data key="d14">tertiary</data>
       <data key="d15">1</data>
       <data key="d16">50</data>
-      <data key="d17">['Çinge-Edincik Yolu', '9132 Sokak', 'Edincik Yeldeğirmeni Sokağı']</data>
+      <data key="d17">['9132 Sokak', 'Edincik Yeldeğirmeni Sokağı', 'Çinge-Edincik Yolu']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">79.95559298850839</data>
@@ -33564,7 +33564,7 @@
     <edge source="2455313846" target="8939868534" id="0">
       <data key="d13">[1244884189, 237659574]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Çinge Sokak', '9132 Sokak']</data>
+      <data key="d17">['9132 Sokak', 'Çinge Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">2416.5968442689327</data>
@@ -33590,7 +33590,7 @@
     <edge source="2455414051" target="8939872878" id="0">
       <data key="d13">[1169399936, 1244884190]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Doğanpınar 11 Sokak', 'Çinge Sokak']</data>
+      <data key="d17">['Çinge Sokak', 'Doğanpınar 11 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">1881.4727649868569</data>
@@ -34595,7 +34595,7 @@
     <edge source="2709869637" target="2709869660" id="0">
       <data key="d13">[1036370073, 403099548]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Martı Sokağı', '17003 Sokak']</data>
+      <data key="d17">['17003 Sokak', 'Martı Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">270.6182619509911</data>
@@ -34927,7 +34927,7 @@
     <edge source="2709869660" target="2709869637" id="0">
       <data key="d13">[1036370073, 403099548]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Martı Sokağı', '17003 Sokak']</data>
+      <data key="d17">['17003 Sokak', 'Martı Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">270.61826195099115</data>
@@ -35873,7 +35873,7 @@
     <edge source="2926264942" target="4335098309" id="0">
       <data key="d13">[1240291842, 435606621]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Yaşar Doğu Caddesi', 'Güngör Sokağı']</data>
+      <data key="d17">['Güngör Sokağı', 'Yaşar Doğu Caddesi']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">595.3505224157954</data>
@@ -36473,7 +36473,7 @@
       <data key="d14">tertiary</data>
       <data key="d15">1</data>
       <data key="d16">50</data>
-      <data key="d17">['Çinge-Edincik Yolu', '9132 Sokak', 'Edincik Yeldeğirmeni Sokağı']</data>
+      <data key="d17">['9132 Sokak', 'Edincik Yeldeğirmeni Sokağı', 'Çinge-Edincik Yolu']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">79.95559298850839</data>
@@ -38350,7 +38350,7 @@
     <edge source="3132959484" target="2441917553" id="0">
       <data key="d13">[1169399922, 236133539]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Eskiziraatli-Akçapınar Yolu', 'Akçapınar Yolu']</data>
+      <data key="d17">['Akçapınar Yolu', 'Eskiziraatli-Akçapınar Yolu']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">75.20185450902014</data>
@@ -39228,7 +39228,7 @@
       <data key="d13">[309134521, 403615521]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['13009 Sokak', '7021 Sokak']</data>
+      <data key="d17">['7021 Sokak', '13009 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">286.60272822481386</data>
@@ -39456,7 +39456,7 @@
       <data key="d13">[1241117516, 309134517]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['13090 Sokak', '7000 Sokak']</data>
+      <data key="d17">['7000 Sokak', '13090 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">155.08519976159403</data>
@@ -40016,7 +40016,7 @@
       <data key="d13">[1241117516, 309134517]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['13090 Sokak', '7000 Sokak']</data>
+      <data key="d17">['7000 Sokak', '13090 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">155.085199761594</data>
@@ -40354,7 +40354,7 @@
       <data key="d13">[309134520, 1184672155]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['Dut Liman Yolu Küme Evler Sokağı', 'Şehit Ali İhsan Kalmaz Sokağı']</data>
+      <data key="d17">['Şehit Ali İhsan Kalmaz Sokağı', 'Dut Liman Yolu Küme Evler Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">624.755499445451</data>
@@ -40404,7 +40404,7 @@
       <data key="d13">[1113746713, 207022635]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['Hasan Şenözen Sokağı', 'Eser Sokağı']</data>
+      <data key="d17">['Eser Sokağı', 'Hasan Şenözen Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">225.19913081868935</data>
@@ -40950,7 +40950,7 @@
     <edge source="3367724908" target="3367727039" id="0">
       <data key="d13">[1169319394, 1240201862, 1240201863]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2080 Sokak', '2135 Sokak', '2090 Cadde']</data>
+      <data key="d17">['2090 Cadde', '2135 Sokak', '2080 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">384.10800887295306</data>
@@ -41002,7 +41002,7 @@
     <edge source="3367727039" target="3367724908" id="0">
       <data key="d13">[1169319394, 1240201862, 1240201863]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2080 Sokak', '2135 Sokak', '2090 Cadde']</data>
+      <data key="d17">['2090 Cadde', '2135 Sokak', '2080 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">384.10800887295306</data>
@@ -41223,7 +41223,7 @@
     <edge source="3367728766" target="3367752636" id="1">
       <data key="d13">[1240139808, 1461804726]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2066 Sokak', '2086 Sokak']</data>
+      <data key="d17">['2086 Sokak', '2066 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">480.1047297295672</data>
@@ -41322,7 +41322,7 @@
     <edge source="3367728774" target="3367739408" id="0">
       <data key="d13">[1169319398, 329828079]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2066 Sokak', '2053 Sokak']</data>
+      <data key="d17">['2053 Sokak', '2066 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">353.16801212424764</data>
@@ -41469,7 +41469,7 @@
     <edge source="3367739408" target="3367728774" id="0">
       <data key="d13">[1169319398, 329828079]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2066 Sokak', '2053 Sokak']</data>
+      <data key="d17">['2053 Sokak', '2066 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">353.16801212424764</data>
@@ -41584,7 +41584,7 @@
     <edge source="3367752636" target="3367728766" id="1">
       <data key="d13">[1240139808, 1461804726]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2066 Sokak', '2086 Sokak']</data>
+      <data key="d17">['2086 Sokak', '2066 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">480.10472972956734</data>
@@ -42019,7 +42019,7 @@
     <edge source="3369622733" target="4059615036" id="0">
       <data key="d13">[403615498, 1242955923]</data>
       <data key="d14">residential</data>
-      <data key="d17">['16034 Sokak', 'Bayır Sokağı']</data>
+      <data key="d17">['Bayır Sokağı', '16034 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">411.58818342711385</data>
@@ -42306,7 +42306,7 @@
     <edge source="3369750993" target="4059506592" id="0">
       <data key="d13">[1185061673, 403603100, 403603095]</data>
       <data key="d14">residential</data>
-      <data key="d17">['4015 Sokak', '4017 Sokak', '4024 Sokak']</data>
+      <data key="d17">['4017 Sokak', '4015 Sokak', '4024 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">433.84129011984885</data>
@@ -42333,7 +42333,7 @@
     <edge source="3369750998" target="10170181795" id="0">
       <data key="d13">[1485432042, 1377895818, 674378650, 1365527645, 330013085]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Mezbaha Yolu Sokağı', '4111 Sokak']</data>
+      <data key="d17">['4111 Sokak', 'Mezbaha Yolu Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">1544.1551640207012</data>
@@ -42541,7 +42541,7 @@
     <edge source="3371863435" target="4564824459" id="0">
       <data key="d13">[460897264, 460897262]</data>
       <data key="d14">residential</data>
-      <data key="d17">['9100 Sokak', '9101 Sokak']</data>
+      <data key="d17">['9101 Sokak', '9100 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">94.65484073266911</data>
@@ -42602,7 +42602,7 @@
     <edge source="3372776781" target="6318187570" id="0">
       <data key="d13">[676275042, 676275044, 676275045, 676275046, 676275048]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['9104 Sokak', 'Düzpınarlık Sokağı', 'Işıkpınarı Evleri Sokağı']</data>
+      <data key="d17">['Düzpınarlık Sokağı', 'Işıkpınarı Evleri Sokağı', '9104 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">1093.3482573236283</data>
@@ -42653,7 +42653,7 @@
     <edge source="3372844004" target="2455313511" id="0">
       <data key="d13">[435610912, 237659569, 1244042834, 1244042836]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Karabayır Sokağı', '9129 Sokak']</data>
+      <data key="d17">['9129 Sokak', 'Karabayır Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">6492.601047420244</data>
@@ -43590,7 +43590,7 @@
     <edge source="4059260636" target="4973747092" id="0">
       <data key="d13">[1241445064, 1239852338, 695604983, 1241445063]</data>
       <data key="d14">residential</data>
-      <data key="d17">['18040 Sokak', '18019 Sokak', '18020 Sokak', '18041 Sokak']</data>
+      <data key="d17">['18019 Sokak', '18041 Sokak', '18020 Sokak', '18040 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">246.2238531611855</data>
@@ -45973,7 +45973,7 @@
     <edge source="4059430796" target="4059430805" id="0">
       <data key="d13">[1459313520, 403592890]</data>
       <data key="d14">residential</data>
-      <data key="d17">['1024 Sokak', '2019 Sokak']</data>
+      <data key="d17">['2019 Sokak', '1024 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">187.70724278420653</data>
@@ -46071,7 +46071,7 @@
     <edge source="4059430805" target="4059430796" id="0">
       <data key="d13">[1459313520, 403592890]</data>
       <data key="d14">residential</data>
-      <data key="d17">['1024 Sokak', '2019 Sokak']</data>
+      <data key="d17">['2019 Sokak', '1024 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">187.70724278420653</data>
@@ -46985,7 +46985,7 @@
     <edge source="4059441041" target="4059441053" id="0">
       <data key="d13">[1170008588, 403594295]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Gündoğan Sokağı', 'Güngör Sokağı']</data>
+      <data key="d17">['Güngör Sokağı', 'Gündoğan Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">222.25399783671008</data>
@@ -47172,7 +47172,7 @@
     <edge source="4059441053" target="4059441041" id="0">
       <data key="d13">[1170008588, 403594295]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Gündoğan Sokağı', 'Güngör Sokağı']</data>
+      <data key="d17">['Güngör Sokağı', 'Gündoğan Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">222.25399783671008</data>
@@ -47532,7 +47532,7 @@
     <edge source="4059456916" target="4059456923" id="0">
       <data key="d13">[1215875778, 403598850]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Kemal Aydos Caddesi', '21045 Sokak']</data>
+      <data key="d17">['21045 Sokak', 'Kemal Aydos Caddesi']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">352.0927527200615</data>
@@ -47620,7 +47620,7 @@
     <edge source="4059456923" target="4059456916" id="0">
       <data key="d13">[1215875778, 403598850]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Kemal Aydos Caddesi', '21045 Sokak']</data>
+      <data key="d17">['21045 Sokak', 'Kemal Aydos Caddesi']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">352.0927527200615</data>
@@ -47939,7 +47939,7 @@
     <edge source="4059472297" target="7449743843" id="0">
       <data key="d13">[403598864, 403598860, 1245509389, 1215873159]</data>
       <data key="d14">residential</data>
-      <data key="d17">['21088 Sokak', '21089 Sokak', '21093 Sokak', '21081 Sokak']</data>
+      <data key="d17">['21081 Sokak', '21089 Sokak', '21093 Sokak', '21088 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">600.4567237522728</data>
@@ -47957,7 +47957,7 @@
     <edge source="4059472316" target="13890027200" id="0">
       <data key="d13">[1242777312, 1242777314, 1041734557]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['21147 Sokak', 'Hasan Sur Caddesi']</data>
+      <data key="d17">['Hasan Sur Caddesi', '21147 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">1762.226816048531</data>
@@ -48058,7 +48058,7 @@
     <edge source="4059506553" target="6569108589" id="0">
       <data key="d13">[699539183, 403603079]</data>
       <data key="d14">residential</data>
-      <data key="d17">['4076 Sokak', '4071 Sokak']</data>
+      <data key="d17">['4071 Sokak', '4076 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">396.669891224928</data>
@@ -48139,7 +48139,7 @@
     <edge source="4059506592" target="3369750993" id="0">
       <data key="d13">[1185061673, 403603100, 403603095]</data>
       <data key="d14">residential</data>
-      <data key="d17">['4015 Sokak', '4017 Sokak', '4024 Sokak']</data>
+      <data key="d17">['4017 Sokak', '4015 Sokak', '4024 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">433.84129011984874</data>
@@ -48475,7 +48475,7 @@
     <edge source="4059615036" target="3369622733" id="0">
       <data key="d13">[403615498, 1242955923]</data>
       <data key="d14">residential</data>
-      <data key="d17">['16034 Sokak', 'Bayır Sokağı']</data>
+      <data key="d17">['Bayır Sokağı', '16034 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">411.5881834271139</data>
@@ -48651,7 +48651,7 @@
       <data key="d13">[1459313518, 1382015194, 1195247006, 403615510]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['1056 Sokak', '1047 Sokak']</data>
+      <data key="d17">['1047 Sokak', '1056 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">265.3843593992998</data>
@@ -48669,7 +48669,7 @@
       <data key="d13">[1382015194, 1195247006, 1459313518, 403615510]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['1056 Sokak', '1047 Sokak']</data>
+      <data key="d17">['1047 Sokak', '1056 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">265.3843593992998</data>
@@ -48839,7 +48839,7 @@
       <data key="d13">[403615521, 309134521]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['13009 Sokak', '7021 Sokak']</data>
+      <data key="d17">['7021 Sokak', '13009 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">286.60272822481386</data>
@@ -49401,7 +49401,7 @@
     <edge source="4059677210" target="6317643539" id="0">
       <data key="d13">[674598971, 1240405804, 1574223254]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2137 Sokak', '2104 Sokak', '2108 Sokak']</data>
+      <data key="d17">['2108 Sokak', '2137 Sokak', '2104 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">557.994676532348</data>
@@ -49444,7 +49444,7 @@
     <edge source="4059677214" target="4059689348" id="1">
       <data key="d13">[1089948938, 1089948939, 1185098815, 1574223255]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2118 Sokak', '2106 Sokak', '2115 Sokak', '2113 Sokak']</data>
+      <data key="d17">['2106 Sokak', '2118 Sokak', '2113 Sokak', '2115 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">861.8607619747578</data>
@@ -49567,7 +49567,7 @@
     <edge source="4059689348" target="4059677214" id="1">
       <data key="d13">[1574223255, 1089948938, 1089948939, 1185098815]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2118 Sokak', '2106 Sokak', '2115 Sokak', '2113 Sokak']</data>
+      <data key="d17">['2106 Sokak', '2118 Sokak', '2113 Sokak', '2115 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">861.8607619747578</data>
@@ -50963,7 +50963,7 @@
     <edge source="4335098309" target="2926264942" id="0">
       <data key="d13">[1240291842, 435606621]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Yaşar Doğu Caddesi', 'Güngör Sokağı']</data>
+      <data key="d17">['Güngör Sokağı', 'Yaşar Doğu Caddesi']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">595.3505224157954</data>
@@ -51176,7 +51176,7 @@
     <edge source="4418672278" target="10182537728" id="0">
       <data key="d13">[131975319, 131975306, 1169399926, 1347977415]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Maden Yolu Sokağı', 'Doğanpınar 1 Sokak']</data>
+      <data key="d17">['Doğanpınar 1 Sokak', 'Maden Yolu Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">8308.07026992541</data>
@@ -51247,7 +51247,7 @@
     </edge>
     <edge source="4422869501" target="10175808262" id="0">
       <data key="d13">[1215873144, 444827678]</data>
-      <data key="d14">['residential', 'tertiary']</data>
+      <data key="d14">['tertiary', 'residential']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">215.37816068953467</data>
@@ -51932,7 +51932,7 @@
     <edge source="4440830380" target="1591665233" id="0">
       <data key="d13">[507970554, 1241495132]</data>
       <data key="d14">residential</data>
-      <data key="d17">['17025 Sokak', 'Şehit Cengiz Karabıyık Caddesi']</data>
+      <data key="d17">['Şehit Cengiz Karabıyık Caddesi', '17025 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">250.08543341533556</data>
@@ -52022,7 +52022,7 @@
     <edge source="4440943839" target="4440943848" id="0">
       <data key="d13">[671598148, 1245499581, 671598150, 1217534151]</data>
       <data key="d14">residential</data>
-      <data key="d17">['6008 Sokak', '6007 Sokak', '6010 Sokak']</data>
+      <data key="d17">['6007 Sokak', '6010 Sokak', '6008 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">269.8378646889256</data>
@@ -52052,7 +52052,7 @@
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">269.83786468892566</data>
-      <data key="d17">['6008 Sokak', '6007 Sokak', '6010 Sokak']</data>
+      <data key="d17">['6007 Sokak', '6010 Sokak', '6008 Sokak']</data>
       <data key="d22">LINESTRING (27.9300527 40.3560681, 27.9299806 40.3560333, 27.9299494 40.3560266, 27.9298859 40.35601, 27.929857 40.3559995, 27.9298353 40.3559756, 27.9298318 40.3559559, 27.9298423 40.3559312, 27.929864 40.3559148, 27.929896 40.355907, 27.9299625 40.3558952, 27.9299933 40.3558917, 27.9300299 40.3558882, 27.9300651 40.355883, 27.9300905 40.3558729, 27.9301094 40.355858, 27.9302202 40.3557254, 27.9302661 40.3556705, 27.9303024 40.3556214, 27.9303137 40.3555877, 27.9303159 40.3555508, 27.9303267 40.3555141, 27.9303378 40.3554977, 27.9303552 40.3554813, 27.9303911 40.3554563, 27.9304327 40.3554369, 27.9304744 40.3554248, 27.9305072 40.3554195, 27.9305299 40.3554172, 27.9305687 40.3554134, 27.9306152 40.3554142, 27.930686 40.3554235, 27.9307768 40.3554336, 27.9308161 40.355438, 27.9310079 40.355488, 27.9310414 40.3554983, 27.9310709 40.3555126, 27.9311179 40.3555412, 27.9311635 40.3555657, 27.9312439 40.3556025, 27.9313217 40.3556281, 27.9314223 40.3556607, 27.9314947 40.3556914, 27.931543 40.355718, 27.931612 40.3557588, 27.9316825 40.35581, 27.9317147 40.3558396, 27.9317274 40.3558585, 27.9317289 40.3558744, 27.9316328 40.3560409, 27.9315711 40.3561746)</data>
     </edge>
     <edge source="4440943848" target="4440943839" id="1">
@@ -52066,7 +52066,7 @@
     </edge>
     <edge source="4440943848" target="4440943853" id="0">
       <data key="d13">[1240855961, 1381636389]</data>
-      <data key="d14">['residential', 'tertiary']</data>
+      <data key="d14">['tertiary', 'residential']</data>
       <data key="d17">Çalışkanlar Caddesi</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
@@ -52093,7 +52093,7 @@
     </edge>
     <edge source="4440943853" target="4440943848" id="0">
       <data key="d13">[1240855961, 1381636389]</data>
-      <data key="d14">['residential', 'tertiary']</data>
+      <data key="d14">['tertiary', 'residential']</data>
       <data key="d17">Çalışkanlar Caddesi</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
@@ -52473,7 +52473,7 @@
     <edge source="4532831643" target="2411392710" id="0">
       <data key="d13">[457081772, 457081775]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Köseresül Sokağı', 'Fırın Sokağı']</data>
+      <data key="d17">['Fırın Sokağı', 'Köseresül Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">207.8627587170879</data>
@@ -52695,7 +52695,7 @@
     <edge source="4532831663" target="6377740790" id="0">
       <data key="d13">[236132020, 1242624940]</data>
       <data key="d14">secondary</data>
-      <data key="d17">['Doğa-Aksakal Yolu', '3024 Sokak']</data>
+      <data key="d17">['3024 Sokak', 'Doğa-Aksakal Yolu']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">418.4408455721579</data>
@@ -53043,7 +53043,7 @@
       <data key="d13">[785040089, 1244047619]</data>
       <data key="d14">primary</data>
       <data key="d15">2</data>
-      <data key="d17">['9189 Cadde', 'Erdek Caddesi']</data>
+      <data key="d17">['Erdek Caddesi', '9189 Cadde']</data>
       <data key="d18">False</data>
       <data key="d19">10-09</data>
       <data key="d20">True</data>
@@ -53733,7 +53733,7 @@
     <edge source="4564795960" target="4564795968" id="0">
       <data key="d13">[460895389, 1243665350]</data>
       <data key="d14">residential</data>
-      <data key="d17">['9046 Sokak', '9047 Sokak']</data>
+      <data key="d17">['9047 Sokak', '9046 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">97.99614311299979</data>
@@ -53742,7 +53742,7 @@
     <edge source="4564795968" target="4564795960" id="0">
       <data key="d13">[460895389, 1243665350]</data>
       <data key="d14">residential</data>
-      <data key="d17">['9046 Sokak', '9047 Sokak']</data>
+      <data key="d17">['9047 Sokak', '9046 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">97.99614311299977</data>
@@ -53982,7 +53982,7 @@
     <edge source="4564801527" target="4564801530" id="0">
       <data key="d13">[460894068, 460894070]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Okul Sokağı', '9073 Sokak']</data>
+      <data key="d17">['9073 Sokak', 'Okul Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">80.10698526098112</data>
@@ -54033,7 +54033,7 @@
     <edge source="4564801530" target="4564801527" id="0">
       <data key="d13">[460894068, 460894070]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Okul Sokağı', '9073 Sokak']</data>
+      <data key="d17">['9073 Sokak', 'Okul Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">80.10698526098112</data>
@@ -54217,7 +54217,7 @@
     <edge source="4564801544" target="4564801562" id="0">
       <data key="d13">[460894088, 460894084, 1243455392]</data>
       <data key="d14">residential</data>
-      <data key="d17">['9077 Sokak', '9124 Sokak']</data>
+      <data key="d17">['9124 Sokak', '9077 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">250.4151191839608</data>
@@ -54293,7 +54293,7 @@
     <edge source="4564801562" target="4564801544" id="0">
       <data key="d13">[1243455392, 460894084, 460894088]</data>
       <data key="d14">residential</data>
-      <data key="d17">['9077 Sokak', '9124 Sokak']</data>
+      <data key="d17">['9124 Sokak', '9077 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">250.41511918396077</data>
@@ -55771,7 +55771,7 @@
     <edge source="4564824459" target="3371863435" id="0">
       <data key="d13">[460897264, 460897262]</data>
       <data key="d14">residential</data>
-      <data key="d17">['9100 Sokak', '9101 Sokak']</data>
+      <data key="d17">['9101 Sokak', '9100 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">94.65484073266911</data>
@@ -56870,7 +56870,7 @@
     <edge source="4703909002" target="4703908999" id="0">
       <data key="d13">[476971400, 476971398]</data>
       <data key="d14">residential</data>
-      <data key="d17">['188 Sokak', '164 Sokak']</data>
+      <data key="d17">['164 Sokak', '188 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">162.0940738468742</data>
@@ -56959,7 +56959,7 @@
     <edge source="4703909022" target="4703909030" id="0">
       <data key="d13">[476971409, 476971410, 476971413]</data>
       <data key="d14">residential</data>
-      <data key="d17">['102 Sokak', '99 Sokak', '201 Sokak']</data>
+      <data key="d17">['102 Sokak', '201 Sokak', '99 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">180.3583489315674</data>
@@ -57012,7 +57012,7 @@
     <edge source="4703909030" target="4703909022" id="0">
       <data key="d13">[476971409, 476971410, 476971413]</data>
       <data key="d14">residential</data>
-      <data key="d17">['102 Sokak', '99 Sokak', '201 Sokak']</data>
+      <data key="d17">['102 Sokak', '201 Sokak', '99 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">180.35834893156746</data>
@@ -57326,7 +57326,7 @@
     <edge source="4703909108" target="4703909161" id="0">
       <data key="d13">[1459928145, 476971468, 1185105989]</data>
       <data key="d14">residential</data>
-      <data key="d17">['186 Sokak', '133 Sokak', '135 Sokak']</data>
+      <data key="d17">['135 Sokak', '186 Sokak', '133 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">234.82144108916884</data>
@@ -57529,7 +57529,7 @@
     <edge source="4703909161" target="6317600131" id="0">
       <data key="d13">[1459928144, 476971466, 476971468]</data>
       <data key="d14">residential</data>
-      <data key="d17">['137 Sokak', '135 Sokak']</data>
+      <data key="d17">['135 Sokak', '137 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">260.3859798275971</data>
@@ -57538,7 +57538,7 @@
     <edge source="4703909161" target="4703909108" id="0">
       <data key="d13">[1459928145, 476971468, 1185105989]</data>
       <data key="d14">residential</data>
-      <data key="d17">['186 Sokak', '133 Sokak', '135 Sokak']</data>
+      <data key="d17">['186 Sokak', '135 Sokak', '133 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">234.82144108916884</data>
@@ -57565,7 +57565,7 @@
     <edge source="4703909171" target="6531849531" id="0">
       <data key="d13">[695599640, 476971451]</data>
       <data key="d14">residential</data>
-      <data key="d17">['122 Sokak', '124 Sokak']</data>
+      <data key="d17">['124 Sokak', '122 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">270.1115351081917</data>
@@ -57738,7 +57738,7 @@
     </edge>
     <edge source="4841680645" target="2455313735" id="0">
       <data key="d13">[1244004611, 492117999]</data>
-      <data key="d14">['residential', 'tertiary']</data>
+      <data key="d14">['tertiary', 'residential']</data>
       <data key="d17">['Bahçe Sokağı', 'Kadıbağı Sokağı']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
@@ -59144,7 +59144,7 @@
     <edge source="4973747091" target="4973747088" id="0">
       <data key="d13">[507970553, 1241908399]</data>
       <data key="d14">residential</data>
-      <data key="d17">['17034 Sokak', '17026 Sokak']</data>
+      <data key="d17">['17026 Sokak', '17034 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">210.9291247496945</data>
@@ -59188,7 +59188,7 @@
     <edge source="4973747092" target="4059260636" id="0">
       <data key="d13">[1241445064, 1241445063, 1239852338, 695604983]</data>
       <data key="d14">residential</data>
-      <data key="d17">['18040 Sokak', '18041 Sokak', '18019 Sokak', '18020 Sokak']</data>
+      <data key="d17">['18019 Sokak', '18041 Sokak', '18020 Sokak', '18040 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">246.22385316118545</data>
@@ -59205,7 +59205,7 @@
     <edge source="4973747096" target="8376543850" id="0">
       <data key="d13">[507970544, 1210759792]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Şehit Bedir Karabıyık Caddesi', 'Şehit Cemil Kaya Caddesi']</data>
+      <data key="d17">['Şehit Cemil Kaya Caddesi', 'Şehit Bedir Karabıyık Caddesi']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">209.9117374496812</data>
@@ -59793,7 +59793,7 @@
     <edge source="6289226263" target="4440943144" id="0">
       <data key="d13">[1239878449, 403603086, 1240855943]</data>
       <data key="d14">residential</data>
-      <data key="d17">['6006 Sokak', '6005 Sokak', '4051 Sokak']</data>
+      <data key="d17">['6005 Sokak', '4051 Sokak', '6006 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">581.6727174094206</data>
@@ -62173,7 +62173,7 @@
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">260.3859798275971</data>
-      <data key="d17">['137 Sokak', '135 Sokak']</data>
+      <data key="d17">['135 Sokak', '137 Sokak']</data>
       <data key="d22">LINESTRING (28.0048378 40.3371785, 28.0031005 40.3372833, 28.0025386 40.3373755, 28.0025074 40.3371713, 28.0020242 40.3372022)</data>
     </edge>
     <edge source="6317602842" target="9585440419" id="0">
@@ -62250,7 +62250,7 @@
     <edge source="6317614617" target="3132960049" id="0">
       <data key="d13">[236133468, 236133469]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Eskiziraatli-Yeniziraatli Yolu', 'Yeniziraatli-Emre Yolu']</data>
+      <data key="d17">['Yeniziraatli-Emre Yolu', 'Eskiziraatli-Yeniziraatli Yolu']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">98.73333300498541</data>
@@ -62387,7 +62387,7 @@
     <edge source="6317643539" target="4059677210" id="0">
       <data key="d13">[674598971, 1240405804, 1574223254]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2137 Sokak', '2104 Sokak', '2108 Sokak']</data>
+      <data key="d17">['2108 Sokak', '2137 Sokak', '2104 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">557.994676532348</data>
@@ -62552,7 +62552,7 @@
     <edge source="6318187570" target="3372776781" id="0">
       <data key="d13">[676275042, 676275044, 676275045, 676275046, 676275048]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['9104 Sokak', 'Düzpınarlık Sokağı', 'Işıkpınarı Evleri Sokağı']</data>
+      <data key="d17">['Düzpınarlık Sokağı', 'Işıkpınarı Evleri Sokağı', '9104 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">1093.3482573236283</data>
@@ -62611,7 +62611,7 @@
       <data key="d14">tertiary</data>
       <data key="d15">2</data>
       <data key="d16">40</data>
-      <data key="d17">['15033 Sokak', 'Vecihibey Caddesi']</data>
+      <data key="d17">['Vecihibey Caddesi', '15033 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">981.8894438279085</data>
@@ -64143,7 +64143,7 @@
     <edge source="6531863823" target="6531863831" id="0">
       <data key="d13">[1221990376, 1242178125]</data>
       <data key="d14">residential</data>
-      <data key="d17">['14012 Sokak', '14011 Sokak']</data>
+      <data key="d17">['14011 Sokak', '14012 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">215.97969749502818</data>
@@ -64679,7 +64679,7 @@
     <edge source="6531882559" target="7389090654" id="0">
       <data key="d13">[1240875377, 1549865597, 695602446, 1375429137]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Sanayi Sokağı', 'Havuzlu Bahçe Sokağı']</data>
+      <data key="d17">['Havuzlu Bahçe Sokağı', 'Sanayi Sokağı']</data>
       <data key="d18">True</data>
       <data key="d20">False</data>
       <data key="d21">91.78678406211708</data>
@@ -64870,7 +64870,7 @@
     <edge source="6531900382" target="6918503929" id="0">
       <data key="d13">[1087963340, 695605068]</data>
       <data key="d14">residential</data>
-      <data key="d17">['17039 Sokak', '17038 Sokak']</data>
+      <data key="d17">['17038 Sokak', '17039 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">264.58923375801777</data>
@@ -65314,8 +65314,8 @@
       <data key="d13">[1538477800, 1235626445]</data>
       <data key="d14">trunk</data>
       <data key="d15">2</data>
-      <data key="d16">['90', '110']</data>
-      <data key="d17">['Gönen Karayolu Caddesi', 'Bursa - Çanakkale Yolu']</data>
+      <data key="d16">['110', '90']</data>
+      <data key="d17">['Bursa - Çanakkale Yolu', 'Gönen Karayolu Caddesi']</data>
       <data key="d18">True</data>
       <data key="d19">D200-03</data>
       <data key="d20">False</data>
@@ -65369,7 +65369,7 @@
     <edge source="6569108589" target="4059506553" id="0">
       <data key="d13">[403603079, 699539183]</data>
       <data key="d14">residential</data>
-      <data key="d17">['4076 Sokak', '4071 Sokak']</data>
+      <data key="d17">['4071 Sokak', '4076 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">396.66989122492794</data>
@@ -66850,7 +66850,7 @@
     <edge source="6918503929" target="6531900382" id="0">
       <data key="d13">[1087963340, 695605068]</data>
       <data key="d14">residential</data>
-      <data key="d17">['17039 Sokak', '17038 Sokak']</data>
+      <data key="d17">['17038 Sokak', '17039 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">264.58923375801777</data>
@@ -67254,7 +67254,7 @@
     <edge source="7449743766" target="11546180256" id="0">
       <data key="d13">[1242514044, 1242514055]</data>
       <data key="d14">residential</data>
-      <data key="d17">['21068 Sokak', '21073 Sokak']</data>
+      <data key="d17">['21073 Sokak', '21068 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">284.0009167265909</data>
@@ -67272,7 +67272,7 @@
     <edge source="7449743843" target="4059472297" id="0">
       <data key="d13">[403598864, 403598860, 1245509389, 1215873159]</data>
       <data key="d14">residential</data>
-      <data key="d17">['21088 Sokak', '21081 Sokak', '21093 Sokak', '21089 Sokak']</data>
+      <data key="d17">['21093 Sokak', '21081 Sokak', '21088 Sokak', '21089 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">600.4567237522728</data>
@@ -67697,7 +67697,7 @@
       <data key="d14">residential</data>
       <data key="d15">2</data>
       <data key="d16">30</data>
-      <data key="d17">['Büyük Levent Caddesi', '15035 Sokak', '15036 Sokak']</data>
+      <data key="d17">['15035 Sokak', '15036 Sokak', 'Büyük Levent Caddesi']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">452.42311940166906</data>
@@ -67707,7 +67707,7 @@
       <data key="d13">[796579096, 1240970523, 1240970524, 1040353478]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['Büyük Levent Caddesi', '15036 Sokak', '15035 Sokak']</data>
+      <data key="d17">['15035 Sokak', '15036 Sokak', 'Büyük Levent Caddesi']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">452.4231194016691</data>
@@ -68181,7 +68181,7 @@
       <data key="d14">residential</data>
       <data key="d15">1</data>
       <data key="d16">['50', '30']</data>
-      <data key="d17">['Celal Atik Caddesi', 'Bandırma Kavşağı', '1042 Cadde']</data>
+      <data key="d17">['1042 Cadde', 'Celal Atik Caddesi', 'Bandırma Kavşağı']</data>
       <data key="d18">True</data>
       <data key="d20">False</data>
       <data key="d21">285.5325030066324</data>
@@ -68540,7 +68540,7 @@
     <edge source="8376543850" target="4973747096" id="0">
       <data key="d13">[1210759792, 507970544]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Şehit Bedir Karabıyık Caddesi', 'Şehit Cemil Kaya Caddesi']</data>
+      <data key="d17">['Şehit Cemil Kaya Caddesi', 'Şehit Bedir Karabıyık Caddesi']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">209.9117374496812</data>
@@ -69265,7 +69265,7 @@
     <edge source="8939868534" target="2455313846" id="0">
       <data key="d13">[1244884189, 237659574]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Çinge Sokak', '9132 Sokak']</data>
+      <data key="d17">['9132 Sokak', 'Çinge Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">2416.5968442689327</data>
@@ -69483,7 +69483,7 @@
     <edge source="8939872878" target="2455414051" id="0">
       <data key="d13">[1169399936, 1244884190]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Doğanpınar 11 Sokak', 'Çinge Sokak']</data>
+      <data key="d17">['Çinge Sokak', 'Doğanpınar 11 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">1881.4727649868569</data>
@@ -69684,7 +69684,7 @@
     </edge>
     <edge source="8939876038" target="10171917827" id="0">
       <data key="d13">[1073680596, 599212319]</data>
-      <data key="d14">['residential', 'tertiary']</data>
+      <data key="d14">['tertiary', 'residential']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">2751.144246989611</data>
@@ -75066,7 +75066,7 @@
       <data key="d18">False</data>
       <data key="d20">[False, True]</data>
       <data key="d21">1544.1551640207006</data>
-      <data key="d17">['Mezbaha Yolu Sokağı', '4111 Sokak']</data>
+      <data key="d17">['4111 Sokak', 'Mezbaha Yolu Sokağı']</data>
       <data key="d22">LINESTRING (27.9555285 40.3515896, 27.9554907 40.3516205, 27.9554757 40.3516554, 27.9554712 40.3517037, 27.9554599 40.3517468, 27.9553374 40.3519083, 27.9548814 40.3522276, 27.9545212 40.3523712, 27.9541567 40.3523781, 27.9538429 40.3523474, 27.9532404 40.3523049, 27.9528292 40.3521954, 27.9516218 40.3522402, 27.9508999 40.3523175, 27.9506363 40.3523795, 27.9503165 40.3525386, 27.9500025 40.352917, 27.9495203 40.3537621, 27.9494151 40.3539217, 27.949278 40.354061, 27.9490692 40.3540958, 27.9479853 40.3535543, 27.9479234 40.3535388, 27.9478572 40.3535496, 27.9477639 40.3535885, 27.9475328 40.3538635, 27.947418 40.3541058, 27.9471067 40.3546675, 27.9470323 40.3548016, 27.9469742 40.3549065, 27.9469131 40.3549761, 27.9468306 40.3550358, 27.9466805 40.3550837, 27.9465304 40.3551054, 27.9463989 40.3551111, 27.9462889 40.3551005, 27.9461896 40.3551099, 27.9460474 40.3551651, 27.9459522 40.3552075, 27.9459169 40.3552233, 27.9457797 40.355288, 27.9456595 40.3553613, 27.9455387 40.3554614, 27.9452864 40.3556939, 27.9450414 40.3559049, 27.9446858 40.3561427, 27.9445847 40.3562123, 27.9443624 40.356365, 27.9441953 40.3564921, 27.9440564 40.3566084, 27.9439205 40.3567284, 27.9437134 40.3569146, 27.9436948 40.3569317, 27.9436814 40.3569418, 27.9436681 40.3569504, 27.943656 40.3569573, 27.943642 40.3569642, 27.9436208 40.3569727, 27.9435967 40.3569802, 27.94357 40.356986, 27.9435487 40.3569887, 27.9435272 40.3569895, 27.9435056 40.356983, 27.9434878 40.3569674, 27.9434767 40.3569466, 27.9434754 40.3569247, 27.9434825 40.3569053, 27.9435327 40.3567964, 27.9435545 40.3566793, 27.9435585 40.3565383, 27.9435338 40.3564579, 27.9434938 40.3563781, 27.9433997 40.3561793, 27.9433603 40.3561187, 27.9432673 40.3559738, 27.9430232 40.3556239)</data>
     </edge>
     <edge source="10170181796" target="10170181795" id="0">
@@ -75193,7 +75193,7 @@
     </edge>
     <edge source="10171917827" target="8939876038" id="0">
       <data key="d13">[1073680596, 599212319]</data>
-      <data key="d14">['residential', 'tertiary']</data>
+      <data key="d14">['tertiary', 'residential']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">2751.14424698961</data>
@@ -75523,7 +75523,7 @@
     </edge>
     <edge source="10175808262" target="4422869501" id="0">
       <data key="d13">[1215873144, 444827678]</data>
-      <data key="d14">['residential', 'tertiary']</data>
+      <data key="d14">['tertiary', 'residential']</data>
       <data key="d17">Koyunculuk Araştırma Enstitüsü</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
@@ -76079,7 +76079,7 @@
       <data key="d20">False</data>
       <data key="d21">8308.070269925416</data>
       <data key="d23">yes</data>
-      <data key="d17">['Maden Yolu Sokağı', 'Doğanpınar 1 Sokak']</data>
+      <data key="d17">['Doğanpınar 1 Sokak', 'Maden Yolu Sokağı']</data>
       <data key="d22">LINESTRING (27.9278155 40.2610032, 27.9280584 40.2610698, 27.9284229 40.2612191, 27.9286451 40.261409, 27.9288495 40.261721, 27.9289384 40.2620398, 27.9289732 40.2621813, 27.9289918 40.2622569, 27.9291156 40.2627067, 27.9294664 40.264096, 27.9297495 40.2653865, 27.9298497 40.2659254, 27.9299684 40.2665827, 27.9300747 40.2672729, 27.9302604 40.2683587, 27.9304552 40.269309, 27.9307515 40.2705625, 27.9309994 40.2715993, 27.931059 40.2717812, 27.9311556 40.2720007, 27.9327465 40.2753678, 27.9328179 40.2754701, 27.9329036 40.2755928, 27.9333702 40.2763579, 27.9345335 40.2780662, 27.9353167 40.2791815, 27.9357202 40.2798546, 27.9358025 40.2799918, 27.9361247 40.2805748, 27.9369255 40.2820805, 27.9377084 40.2835043, 27.9381514 40.2843421, 27.9385207 40.2850406, 27.9388524 40.2858592, 27.9389656 40.2862017, 27.9390379 40.2864691, 27.9393961 40.2880049, 27.9394461 40.2882706, 27.9394649 40.2884787, 27.9394719 40.2885589, 27.9394836 40.2886915, 27.9395282 40.2889206, 27.9396036 40.2892202, 27.9399738 40.2901884, 27.940293 40.2909837, 27.9404891 40.291572, 27.9406651 40.2921761, 27.9408062 40.2928843, 27.9410951 40.2949157, 27.9410844 40.2954335, 27.9410529 40.2955765, 27.9410163 40.2957427, 27.9408821 40.2960757, 27.9408565 40.2962514, 27.9408552 40.2965078, 27.9408545 40.2970687, 27.9409369 40.2989102, 27.9409897 40.3015622, 27.9410052 40.3017756, 27.9410609 40.3033151, 27.9411616 40.3052458, 27.9412772 40.3080576, 27.9412835 40.3084041, 27.9412166 40.3107888, 27.9411541 40.3122954, 27.9411517 40.3125704, 27.9411648 40.3128732, 27.9413811 40.3151499, 27.9414955 40.31651, 27.9416637 40.3185185, 27.9417247 40.3199291, 27.9417331 40.3215982, 27.9417176 40.3224402, 27.9417213 40.3226768, 27.9417412 40.3230189, 27.9418144 40.32381, 27.9419432 40.3245304, 27.9426013 40.3281087, 27.9426797 40.328535, 27.9430195 40.3299418, 27.9432046 40.3304293, 27.9433657 40.3308368, 27.9434964 40.3311518, 27.9436189 40.3314235, 27.9437452 40.3316355, 27.9440015 40.3319343, 27.9452353 40.3331926)</data>
     </edge>
     <edge source="10182537728" target="6314340356" id="0">
@@ -77542,7 +77542,7 @@
       <data key="d14">primary</data>
       <data key="d15">2</data>
       <data key="d16">50</data>
-      <data key="d17">['Cumhuriyet Caddesi', 'Atatürk Caddesi']</data>
+      <data key="d17">['Atatürk Caddesi', 'Cumhuriyet Caddesi']</data>
       <data key="d18">True</data>
       <data key="d20">False</data>
       <data key="d21">289.24236004528467</data>
@@ -78913,7 +78913,7 @@
     <edge source="10798044008" target="2285828367" id="0">
       <data key="d13">[236132962, 1546064644]</data>
       <data key="d14">tertiary</data>
-      <data key="d17">['Yeniyenice-Dedeoba Yolu', 'Yeniyenice Yolu']</data>
+      <data key="d17">['Yeniyenice Yolu', 'Yeniyenice-Dedeoba Yolu']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">89.40398950056804</data>
@@ -81153,7 +81153,7 @@
       <data key="d15">2</data>
       <data key="d17">İsmet İnönü Caddesi</data>
       <data key="d18">False</data>
-      <data key="d26">['8.25', '15']</data>
+      <data key="d26">['15', '8.25']</data>
       <data key="d20">True</data>
       <data key="d21">45.633030319517324</data>
       <data key="d22">LINESTRING (27.9759008 40.3569991, 27.975872 40.3569817, 27.9756952 40.3568747, 27.9755719 40.3567955, 27.9754842 40.3567391)</data>
@@ -81365,7 +81365,7 @@
     <edge source="11136756812" target="11136756844" id="0">
       <data key="d13">[1201146296, 1243420858]</data>
       <data key="d14">residential</data>
-      <data key="d17">['9103 Sokak', '9161 Sokak']</data>
+      <data key="d17">['9161 Sokak', '9103 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">283.059269767247</data>
@@ -81458,7 +81458,7 @@
     <edge source="11136756844" target="11136756812" id="0">
       <data key="d13">[1201146296, 1243420858]</data>
       <data key="d14">residential</data>
-      <data key="d17">['9103 Sokak', '9161 Sokak']</data>
+      <data key="d17">['9161 Sokak', '9103 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">283.059269767247</data>
@@ -81929,7 +81929,7 @@
     <edge source="11546180256" target="7449743766" id="0">
       <data key="d13">[1242514044, 1242514055]</data>
       <data key="d14">residential</data>
-      <data key="d17">['21068 Sokak', '21073 Sokak']</data>
+      <data key="d17">['21073 Sokak', '21068 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">284.00091672659084</data>
@@ -82611,7 +82611,7 @@
     <edge source="12744536693" target="1452067092" id="0">
       <data key="d13">[131975355, 1376451870]</data>
       <data key="d14">residential</data>
-      <data key="d17">['Yenisığırcı 1 Sokak', 'Doğruca 22 Sokak']</data>
+      <data key="d17">['Doğruca 22 Sokak', 'Yenisığırcı 1 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">408.0275662368795</data>
@@ -82621,7 +82621,7 @@
       <data key="d13">[1328540256, 436877112, 435606109]</data>
       <data key="d14">trunk</data>
       <data key="d15">2</data>
-      <data key="d16">['70', '50', '110']</data>
+      <data key="d16">['50', '70', '110']</data>
       <data key="d17">['Bursa - Çanakkale Yolu', 'Bandırma-Balıkesir Karayolu Caddesi']</data>
       <data key="d18">True</data>
       <data key="d19">D200-03</data>
@@ -83487,7 +83487,7 @@
       <data key="d13">[695602448, 1549865596]</data>
       <data key="d14">residential</data>
       <data key="d16">30</data>
-      <data key="d17">['Sanayi Sokağı', 'Havuzlu Bahçe Sokağı']</data>
+      <data key="d17">['Havuzlu Bahçe Sokağı', 'Sanayi Sokağı']</data>
       <data key="d18">True</data>
       <data key="d20">False</data>
       <data key="d21">85.79826375315923</data>
@@ -83806,7 +83806,7 @@
       <data key="d13">[1555090564, 1111793581, 166170236, 1177662525, 1177662526]</data>
       <data key="d24">yes</data>
       <data key="d14">primary</data>
-      <data key="d15">['1', '2']</data>
+      <data key="d15">['2', '1']</data>
       <data key="d16">50</data>
       <data key="d17">Atatürk Caddesi</data>
       <data key="d18">True</data>
@@ -83899,7 +83899,7 @@
     <edge source="13606050985" target="4703909173" id="0">
       <data key="d13">[1185105985, 1229132693]</data>
       <data key="d14">residential</data>
-      <data key="d17">['105 Sokak', '197 Sokak']</data>
+      <data key="d17">['197 Sokak', '105 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">214.00505945970875</data>
@@ -83967,7 +83967,7 @@
     <edge source="13629948442" target="13641940065" id="0">
       <data key="d13">[1191611438, 674613046]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2074 Sokak', '2111 Sokak']</data>
+      <data key="d17">['2111 Sokak', '2074 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">False</data>
       <data key="d21">509.8069017537351</data>
@@ -84180,7 +84180,7 @@
     <edge source="13641940065" target="13629948442" id="0">
       <data key="d13">[674613046, 1191611438]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2074 Sokak', '2111 Sokak']</data>
+      <data key="d17">['2111 Sokak', '2074 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">509.806901753735</data>
@@ -84206,7 +84206,7 @@
     <edge source="13649781643" target="4059677234" id="0">
       <data key="d13">[1574223256, 1240201865]</data>
       <data key="d14">residential</data>
-      <data key="d17">['2121 Sokak', '2115 Sokak']</data>
+      <data key="d17">['2115 Sokak', '2121 Sokak']</data>
       <data key="d18">False</data>
       <data key="d20">True</data>
       <data key="d21">515.6954345516136</data>
@@ -84670,7 +84670,7 @@
       <data key="d21">111.12010747502391</data>
       <data key="d22">LINESTRING (27.9490316 40.3445642, 27.9490378 40.3445507, 27.9490739 40.344506, 27.9497408 40.343948, 27.9499186 40.343833)</data>
     </edge>
-    <data key="d0">2026-12-08 19:34:44</data>
+    <data key="d0">2026-12-17 11:56:31</data>
     <data key="d1">OSMnx 2.2.0</data>
     <data key="d2">epsg:4326</data>
     <data key="d3">True</data>
