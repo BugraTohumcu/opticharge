@@ -1,5 +1,5 @@
 import pytest
-from opticharge.graph.poi import euclidean_distance, gaussian_decay
+from opticharge.graph.poi import euclidean_distance, gaussian_decay, compute_poi_score
 
 @pytest.mark.parametrize(
         "xi, yi, xj, yj, expected",
@@ -42,3 +42,19 @@ def test_gaussian_invalid_sigma(sigma):
 def test_gaussian_invalid_distance(distance):
     with pytest.raises(ValueError):
         gaussian_decay(distance, 1)
+
+@pytest.mark.parametrize(
+    "distance, category, expected",
+    [
+        (0, "supermarket", 3.0),
+        (0, "school", 1.0),
+        (100, "supermarket", 2.64749071),
+        (200, "hospital", 1.21306132),
+        (400, "parking", 0.40600585),
+        (600, "fuel", 0.02221799),
+    ]
+)
+def test_compute_poi_score(distance, category, expected):
+    score = compute_poi_score(distance, category, sigma=200.0)
+
+    assert score == pytest.approx(expected)
