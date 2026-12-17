@@ -58,3 +58,15 @@ def test_compute_poi_score(distance, category, expected):
     score = compute_poi_score(distance, category, sigma=200.0)
 
     assert score == pytest.approx(expected)
+
+def test_compute_poi_score_weight_effect():
+    supermarket = compute_poi_score(100, "supermarket")
+    school = compute_poi_score(100, "school")
+
+    assert supermarket == pytest.approx(3 * school)
+
+def test_compute_poi_score_sigma_effect():
+    s1 = compute_poi_score(100, "hospital", sigma=100)
+    s2 = compute_poi_score(100, "hospital", sigma=200)
+
+    assert s2 > s1
