@@ -26,4 +26,4 @@ graph_to_xlsx(street_graph)
 
 # save graph
 print("Save: Graph")
-graph_to_graphml(street_graph)
+graph_to_graphml(street_graph, "street_map")
