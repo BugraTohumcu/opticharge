@@ -1,7 +1,7 @@
-"""Graph loading. Placeholder until T1 provides its own load_graph.
+"""Graph loading.
 
-Custom attributes (degree_c, betweenness_c, closeness_c) are read from graphml as
-strings, so node_dtypes converts them to float.
+Custom attributes (degree_c, betweenness_c, closeness_c, poi_score) are read from
+graphml as strings, so node_dtypes converts them to float.
 """
 from __future__ import annotations
 
