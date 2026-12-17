@@ -13,6 +13,7 @@ DATA_PROCESSED = ROOT / "data" / "processed"
 OUTPUTS = ROOT / "outputs"
 FIGURES = OUTPUTS / "figures"
 MAPS = OUTPUTS / "maps"
+STREET_MAP = "data/street_map.graphml"
 
 # --- Place and coordinate systems ---
 PLACE = "Bandırma, Balıkesir, Türkiye"
