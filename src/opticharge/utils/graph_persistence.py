@@ -21,5 +21,5 @@ def graph_to_xlsx(g, drop_geometry = True):
 def graph_to_graphml(g, name:str):
     cwd = os.getcwd()
 
-    dest = os.path.join(cwd, data_dir_name, name)
+    dest = os.path.join(cwd, data_dir_name, name + ".graphml")
     ox.save_graphml(g, filepath=dest)
