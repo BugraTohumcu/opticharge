@@ -110,7 +110,7 @@ def _street_name(G, node) -> str:
 def top_k_table(nodes: pd.DataFrame, k: int = 10, G=None) -> pd.DataFrame:
     """Top k nodes for each centrality, with nearby street names if G is given."""
     frames = []
-    for metric in ("degree", "betweenness", "closeness"):
+    for metric in ("degree", "betweenness", "closeness", "poi_score"):
         top = nodes.nlargest(k, metric)[["node_id", metric]].copy()
         top.columns = ["node_id", "value"]
         top.insert(0, "metric", metric)
