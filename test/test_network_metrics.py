@@ -47,9 +47,9 @@ def test_top_k_table_street_names():
     g.add_node(3)
     nodes = pd.DataFrame(
         {"node_id": [1, 2, 3], "degree": [3, 2, 1], "betweenness": [0.1, 0.5, 0.2],
-         "closeness": [0.3, 0.2, 0.1]}
+         "closeness": [0.3, 0.2, 0.1], "poi_score": [1.0, 3.0, 2.0]}
     )
     t = top_k_table(nodes, k=2, G=g)
-    assert len(t) == 6
+    assert len(t) == 8
     top_btw = t[(t.metric == "betweenness") & (t["rank"] == 1)].iloc[0]
     assert top_btw["node_id"] == 2 and top_btw["street"] == "Atatürk Cd."

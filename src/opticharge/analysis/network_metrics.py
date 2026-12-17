@@ -91,6 +91,7 @@ def nodes_from_graph(G) -> pd.DataFrame:
                 "degree": float(d.get("degree_c", np.nan)),
                 "betweenness": float(d.get("betweenness_c", np.nan)),
                 "closeness": float(d.get("closeness_c", np.nan)),
+                "poi_score": float(d.get("poi_score", np.nan)),
             }
         )
     return pd.DataFrame(rows)

@@ -1,6 +1,6 @@
 # Rapor taslağı: §2 Veri ve §3 Ağ modeli
 
-_Taslak. `[BEKLİYOR]` işaretli yerler gerçek veri gelince doldurulur. Sayılar 15 Aralık 2026 snapshot'ından ve geçici graph'tan (T1 öncesi, travel_time ağırlıklı SCC) hesaplandı; İnanç'ın T1 çıktısıyla yeniden koşulup doğrulanmalı._
+_Taslak. `[BEKLİYOR]` işaretli yerler gerçek veri gelince doldurulur. Sayılar 15 Aralık 2026 snapshot'ından ve T1 graph'ından (17 Aralık, travel_time ağırlıklı SCC) hesaplandı._
 
 ## 2. Veri
 
@@ -21,7 +21,7 @@ Bandırma'ya indirgeme: adreste "Bandırma / Balıkesir" geçen 24 kayıt kaldı
 | Yol node'una ≤ 300 m | 17 |
 | Tekil node | 15 |
 
-> **Not (ekip kararı gerek):** Plan ~20 tekil node bekliyordu; geçici graph ile 15 çıktı. Beş halka açık kayıt 300 m'den uzak (ŞRJ/22253: 573 m, 22254: 359 m, 6633: 811 m, 19632: 301 m, 20522: 329 m). Senaryo A'da p = 15 olur ya da `SNAP_MAX_M` 850 m'ye çıkarılır. T1'in kesin graph'ıyla yeniden kontrol edilecek.
+> **Not (ekip kararı gerek):** Plan ~20 tekil node bekliyordu; T1 graph'ı ile 15 çıktı. Beş halka açık kayıt 300 m'den uzak (ŞRJ/22253: 573 m, 22254: 359 m, 6633: 811 m, 19632: 301 m, 20522: 329 m). Senaryo A'da p = 15 olur ya da `SNAP_MAX_M` 850 m'ye çıkarılır.
 
 ### 2.3 Nüfus (Meta, High Resolution Population Density Maps)
 Kaynak: Meta Data for Good, High Resolution Population Density Maps, Türkiye 2020, HDX (CC BY 4.0). Plandaki WorldPop'un dosya sunucusuna erişilemediği için bu kaynak kullanıldı. Veri, Türkiye'yi yaklaşık 30 m'lik karelere bölüp her karedeki tahmini kişi sayısını verir. Bandırma ilçe poligonuyla kesilen dosya (`bandirma_pop_meta_2020_ilce.csv`: lat, lon, population) 33.547 nokta ve 155.462 kişi içerir.
@@ -65,7 +65,7 @@ Betweenness ana giriş-çıkış akslarında (Balıkesir, Gönen, Erdek yolları
 
 **Closeness** (gelen yön, travel_time), ilk 5: ilk dördü Bandırma Kavşağı ve bağlanan yollar (Korozman Cd., Atatürk Cd.), beşinci Korozman Cd. üzerindedir.
 
-Tam listeler `outputs/metrics/` altındadır; figürler Erdem'dedir. Bu değerler geçici graph'tandır, T1 gelince yenilenecek.
+Tam listeler `outputs/metrics/` altındadır; figürler Erdem'dedir.
 
 ## Kaynak kodu
 `src/opticharge/analysis/network_metrics.py`, `data_sources/{pois,epdk,population}.py`; testler `test/`.
