@@ -11,6 +11,7 @@ import re
 from datetime import date
 from pathlib import Path
 
+import geopandas as gpd
 import numpy as np
 import osmnx as ox
 import pandas as pd
@@ -120,10 +121,28 @@ def filter_bandirma(
     return kept, dropped
 
 
+def road_dist_m(df: pd.DataFrame, G) -> np.ndarray:
+    """Distance (m) from each station to the nearest road edge, measured in EPSG:32635."""
+    Gp = ox.project_graph(G, to_crs=config.CRS_METRIC)
+    pts = gpd.GeoSeries(
+        gpd.points_from_xy(df["lon"], df["lat"]), crs=config.CRS_STORE
+    ).to_crs(config.CRS_METRIC)
+    _, dists = ox.distance.nearest_edges(
+        Gp, X=pts.x.to_numpy(), Y=pts.y.to_numpy(), return_dist=True
+    )
+    return np.asarray(dists, dtype=float)
+
+
 def snap_to_nodes(
     df: pd.DataFrame, G, max_m: float = config.SNAP_MAX_M
 ) -> pd.DataFrame:
-    """Snap to the nearest node; stations farther than max_m are logged and dropped."""
+    """Snap each station to its nearest node.
+
+    A station is kept if it lies within max_m of a road edge. The gate uses the road,
+    not the node: on intercity roads intersections are far apart, so a station 25 m
+    from the road can be 800 m from the nearest intersection. snap_dist_m is still the
+    distance to the chosen node. Dropped stations are logged.
+    """
     if df.empty:
         return df.assign(node_id=pd.Series(dtype="int64"), snap_dist_m=pd.Series(dtype=float))
     node_ids, dists = ox.distance.nearest_nodes(
@@ -132,11 +151,19 @@ def snap_to_nodes(
     out = df.copy()
     out["node_id"] = np.asarray(node_ids)
     out["snap_dist_m"] = np.asarray(dists, dtype=float)
-    too_far = out["snap_dist_m"] > max_m
-    for _, r in out[too_far].iterrows():
+    road = road_dist_m(out, G)
+    too_far = pd.Series(road > max_m, index=out.index)
+    for (_, r), d in zip(out[too_far].iterrows(), road[too_far.to_numpy()]):
         log.warning(
-            "Station too far from any node, dropped: %s (%.0f m)", r["station_id"], r["snap_dist_m"]
+            "Station too far from any road, dropped: %s (%.0f m to road, %.0f m to node)",
+            r["station_id"], d, r["snap_dist_m"],
         )
+    for (_, r), d in zip(out[~too_far].iterrows(), road[~too_far.to_numpy()]):
+        if r["snap_dist_m"] > max_m:
+            log.info(
+                "Station kept, near a road but far from a node: %s (%.0f m to road, %.0f m to node)",
+                r["station_id"], d, r["snap_dist_m"],
+            )
     return out[~too_far].reset_index(drop=True)
 
 
