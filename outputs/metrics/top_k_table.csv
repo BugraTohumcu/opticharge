@@ -1,14 +1,14 @@
 metric,rank,node_id,value,street
 degree,1,3132955913,0.0036968576709796672,
 degree,2,4564801578,0.0036968576709796672,"Niyazi Güler Sokağı, Edincik Kurtuluş Caddesi, Fabrika Yeni Sokağı"
-degree,3,11136756849,0.0036968576709796672,9161 Sokak
-degree,4,2584200665,0.0033271719038817003,"Nato Caddesi, 2142 Sokak, Atatürk Caddesi"
-degree,5,313049127,0.0029574861367837337,"16009 Sokak, Ziraat Bahçesi Yolu Sokağı, Mehmetçik Caddesi, 16002 Sokak"
-degree,6,662084120,0.0029574861367837337,"Esentepe Caddesi, Ayyıldız Tepe Caddesi"
-degree,7,1452066614,0.0029574861367837337,"Yenisığırcı 9 Sokak, Yenisığırcı 12 Sokak"
-degree,8,1452066629,0.0029574861367837337,"Yenisığırcı 7 Sokak, Yenisığırcı 12 Sokak"
-degree,9,1452066722,0.0029574861367837337,
-degree,10,1452067033,0.0029574861367837337,"Doğruca 22 Sokak, Yenisığırcı-Doğruca Yolu, Yenisığırcı 11 Sokak, Yenisığırcı 9 Sokak"
+degree,3,6314340374,0.0036968576709796672,
+degree,4,11136756849,0.0036968576709796672,9161 Sokak
+degree,5,2584200665,0.0033271719038817003,"Nato Caddesi, 2142 Sokak, Atatürk Caddesi"
+degree,6,313049127,0.0029574861367837337,"16009 Sokak, Ziraat Bahçesi Yolu Sokağı, Mehmetçik Caddesi, 16002 Sokak"
+degree,7,662084120,0.0029574861367837337,"Esentepe Caddesi, Ayyıldız Tepe Caddesi"
+degree,8,1452066614,0.0029574861367837337,"Yenisığırcı 9 Sokak, Yenisığırcı 12 Sokak"
+degree,9,1452066629,0.0029574861367837337,"Yenisığırcı 7 Sokak, Yenisığırcı 12 Sokak"
+degree,10,1452066722,0.0029574861367837337,
 betweenness,1,1452068168,0.3094362838924193,"Doğruca Yolu, Bandırma-Balıkesir Karayolu Caddesi, Ömerli Yolu"
 betweenness,2,1452068167,0.25760371435758894,"Doğruca Yolu, Bandırma-Balıkesir Karayolu Caddesi"
 betweenness,3,168469873,0.21781054151308665,"Gönen Karayolu Caddesi, Erdek Caddesi"
@@ -29,3 +29,13 @@ closeness,7,13430215223,0.0016296606926329723,"Nato Caddesi, Atatürk Caddesi"
 closeness,8,1591613031,0.0016292304339567683,"Atatürk Caddesi, Nato Caddesi"
 closeness,9,2926241334,0.0016278813492974756,"Atatürk Caddesi, Celal Atik Caddesi"
 closeness,10,3367777352,0.0016278519661455325,"Nato Caddesi, Atatürk Caddesi"
+poi_score,1,1587843384,49.182735232955956,"Büyük Levent Caddesi, Lale Bayır Caddesi, Livatya Caddesi"
+poi_score,2,2171601515,44.50224984739741,"Terziler Caddesi, Eski İtfaiye Caddesi"
+poi_score,3,1587559284,44.39251642335067,"Büyük Levent Caddesi, Kültür Caddesi"
+poi_score,4,3144525446,43.663073752569815,"Kaşif Acar Caddesi, Demirciler Caddesi"
+poi_score,5,2171601529,43.45468794883035,"İsmet İnönü Caddesi, Eski İtfaiye Caddesi"
+poi_score,6,2171601500,43.13390773488088,"Kaşif Acar Caddesi, Terziler Caddesi"
+poi_score,7,1592502269,43.106313909082814,"İsmet İnönü Caddesi, İstiklal Caddesi"
+poi_score,8,7333335042,43.044393764385624,"İsmet İnönü Caddesi, İstiklal Caddesi"
+poi_score,9,3144525468,42.99452662459579,"Eski İtfaiye Caddesi, Demirciler Caddesi"
+poi_score,10,2171601472,42.91336836125272,"Kaşif Acar Caddesi, Hal Caddesi"

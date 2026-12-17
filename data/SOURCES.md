@@ -6,5 +6,5 @@
 | `raw/pois_20261215.geojson` | © OpenStreetMap contributors | ODbL 1.0 |
 | `processed/stations.csv` | EPDK charging station service, snapshot of 15 December 2026, filtered to Bandirma | EPDK |
 
-`processed/` and `outputs/metrics/` were computed on a temporary graph and are provisional until the T1 graph is available.
+`processed/` and `outputs/metrics/` were computed on the T1 graph (`processed/graph.graphml`).
 The nationwide EPDK snapshot is not stored in this repository.
