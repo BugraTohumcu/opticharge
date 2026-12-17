@@ -32,6 +32,7 @@ POI_TAGS: dict[str, dict[str, str | list[str]]] = {
 }
 POI_WEIGHTS = {"supermarket": 3, "parking": 3, "hospital": 2, "fuel": 2, "school": 1}
 BUFFER_M = 300
+SIGMA    = 150
 
 # --- Population (Meta 2020 point CSV: lat, lon, population) ---
 POPULATION_CSV = DATA_RAW / "bandirma_pop_meta_2020_ilce.csv"
