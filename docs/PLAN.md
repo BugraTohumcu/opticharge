@@ -305,7 +305,7 @@ SOLVER_TIME_LIMIT_S = 600
   - `"bad_coords"`: enlem/boylam boş ya da sayıya çevrilemiyor.
   - `"address"`: adres Bandırma ilçesi değil.
   - `"outside_polygon"`: adres doğru ama nokta ilçe poligonunun dışında.
-- `snap_to_nodes(df, G, max_m=config.SNAP_MAX_M) -> pd.DataFrame` `node_id` ve `snap_dist_m` ekler; `snap_dist_m > max_m` olanları atar ve loglar.
+- `snap_to_nodes(df, G, max_m=config.SNAP_MAX_M) -> pd.DataFrame` `node_id` ve `snap_dist_m` (seçilen node'a uzaklık) ekler. En yakın **yol kenarına** `max_m`'den uzak olanları atar ve loglar (EPSG:32635). Node'a uzaklık kapı olarak kullanılmaz: şehirlerarası yolda kavşaklar seyrek olduğu için yol kenarındaki istasyon kavşağa 800 m uzak olabilir.
 - `existing_node_ids(stations: pd.DataFrame, public_only: bool = True) -> list[int]` sıralı ve tekil liste döner.
 
 - [ ] **Step 1: Failing tests.** Fixture'da 4 kayıt var: (a) Bandırma, iyi koordinat; (b) Bandırma adresli ama koordinatı 39.7079, 27.9686; (c) "Bandırma Caddesi … Karesi / BALIKESİR"; (d) Bandırma, (a) ile aynı node'a düşüyor.

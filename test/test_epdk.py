@@ -49,9 +49,7 @@ def test_filter_marks_bad_coords_first(stations):
 
 def test_existing_nodes_unique(stations):
     kept, _ = filter_bandirma(stations, DISTRICT)
-    G = nx.MultiDiGraph(crs="EPSG:4326")
-    G.add_node(5, x=27.9357, y=40.3378)
-    G.add_node(7, x=28.0, y=40.4)
+    G = _toy_graph({5: (27.9357, 40.3378), 7: (28.0, 40.4)}, [(5, 7)])
     snapped = snap_to_nodes(kept, G)
     # A and D snap to the same node and count once
     assert list(snapped["node_id"]) == [5, 5]
@@ -66,12 +64,32 @@ def test_existing_nodes_public_only():
     assert existing_node_ids(df, public_only=False) == [1, 2]
 
 
-def test_snap_drops_far_stations():
+def _toy_graph(nodes: dict, edges: list) -> nx.MultiDiGraph:
+    """nodes: {id: (lon, lat)}; each edge is added in both directions."""
     G = nx.MultiDiGraph(crs="EPSG:4326")
-    G.add_node(1, x=27.9357, y=40.3378)
+    for n, (x, y) in nodes.items():
+        G.add_node(n, x=x, y=y)
+    for u, v in edges:
+        G.add_edge(u, v, length=1.0)
+        G.add_edge(v, u, length=1.0)
+    return G
+
+
+def test_snap_drops_far_stations():
+    G = _toy_graph({1: (27.9357, 40.3378), 2: (27.9367, 40.3378)}, [(1, 2)])
     df = pd.DataFrame({"station_id": ["near", "far"], "lat": [40.3378, 40.40], "lon": [27.9357, 28.00]})
     out = snap_to_nodes(df, G, max_m=300)
     assert list(out["station_id"]) == ["near"]
+
+
+def test_snap_keeps_station_near_road_far_from_node():
+    # Straight road ~1.7 km long; the station is ~20 m from the road but ~850 m from both ends.
+    G = _toy_graph({1: (27.90, 40.30), 2: (27.92, 40.30)}, [(1, 2)])
+    df = pd.DataFrame({"station_id": ["mid"], "lat": [40.30018], "lon": [27.91]})
+    out = snap_to_nodes(df, G, max_m=300)
+    assert list(out["station_id"]) == ["mid"]
+    assert out["snap_dist_m"].iloc[0] > 800
+    assert out["node_id"].iloc[0] in (1, 2)
 
 
 def test_parse_counts_dc_and_max_kw():

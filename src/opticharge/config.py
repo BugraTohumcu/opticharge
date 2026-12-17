@@ -60,7 +60,7 @@ R_SWEEP_S = [180, 300, 420, 600]
 P_SWEEP = [5, 10, 15, 20, 25, 30, 40]
 K_NEW = [3, 5, 10]
 MATCH_RADII_M = [500, 1000]
-SNAP_MAX_M = 300
+SNAP_MAX_M = 300  # station kept if within this distance of a road edge (T3)
 SOLVER_TIME_LIMIT_S = 600
 
 # --- EPDK ---

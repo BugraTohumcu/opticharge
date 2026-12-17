@@ -10,7 +10,9 @@ Yol ağı `osmnx` ile "Bandırma, Balıkesir, Türkiye" için `network_type="dri
 ### 2.2 Mevcut şarj istasyonları (EPDK)
 Kaynak: EPDK açık REST servisi `https://apigateway.epdk.gov.tr/sarjIstasyonlari` (GET, JSON gövde `{}`, token yok). Parametresiz sorgu saatte bir kez yapılabildiği için 15 Aralık 2026'da tek seferde alınan ham yanıt (17.394 kayıt) saklandı ve tüm analizler bu snapshot üzerinden yapıldı.
 
-Bandırma'ya indirgeme: adreste "Bandırma / Balıkesir" geçen 24 kayıt kaldı. Bunlardan ŞRJ/9124'ün adresi Bandırma, koordinatı Balıkesir merkezinde (39.708, 27.969) olduğu için ilçe poligonu dışında kalıp dışlandı. Kalan 23 kaydın 22'si halka açık, 1'i özel. Halka açık istasyonlar en yakın yol node'una bağlandı; node'a 300 m'den uzak olanlar dışlandı (`SNAP_MAX_M`).
+Bandırma'ya indirgeme: adreste "Bandırma / Balıkesir" geçen 24 kayıt kaldı. Bunlardan ŞRJ/9124'ün adresi Bandırma, koordinatı Balıkesir merkezinde (39.708, 27.969) olduğu için ilçe poligonu dışında kalıp dışlandı. Kalan 23 kaydın 22'si halka açık, 1'i özel.
+
+İstasyonlar en yakın yol node'una bağlandı. Bir istasyonun tutulup tutulmayacağına node'a değil **yola** olan uzaklığa bakıldı: en yakın yol kenarına 300 m'den uzak olanlar dışlandı (`SNAP_MAX_M`, EPSG:32635'te ölçülür). Sebebi şu: node'lar kavşaklardır ve şehirlerarası yollarda kavşaklar seyrektir. Node'a uzaklık kullanılsaydı yolun hemen kenarındaki istasyonlar da atılırdı. Örneğin Toyota Plaza Altan (ŞRJ/6633) yola 24 m, ama en yakın kavşağa 811 m uzaktadır. Node'a uzaklıkla 300 m kuralı 22 halka açık kayıttan 5'ini atıp 15 tekil node bırakıyordu. Yola uzaklıkla yalnızca BANÜ Merkezi Derslik (ŞRJ/22253) düşer: kampüs içindedir, kampüs yolları sürüş ağında yoktur ve yola 442 m uzaktadır. Bu kaydın node'u, kampüsteki diğer iki istasyonun node'uyla aynıdır. Bu yüzden tekil node sayısı değişmez.
 
 | Adım | Kayıt |
 |---|---|
@@ -18,10 +20,21 @@ Bandırma'ya indirgeme: adreste "Bandırma / Balıkesir" geçen 24 kayıt kaldı
 | Adres süzgeci (Bandırma / Balıkesir) | 24 |
 | İlçe poligonu içi | 23 |
 | Halka açık | 22 |
-| Yol node'una ≤ 300 m | 17 |
-| Tekil node | 15 |
+| Yola ≤ 300 m (halka açık) | 21 |
+| Tekil node (halka açık) | 18 |
 
-> **Not (ekip kararı gerek):** Plan ~20 tekil node bekliyordu; T1 graph'ı ile 15 çıktı. Beş halka açık kayıt 300 m'den uzak (ŞRJ/22253: 573 m, 22254: 359 m, 6633: 811 m, 19632: 301 m, 20522: 329 m). Senaryo A'da p = 15 olur ya da `SNAP_MAX_M` 850 m'ye çıkarılır.
+Birden fazla istasyon aynı node'a düşebilir: BANÜ Rektörlük ile BANÜ ATM aynı node'dadır, Liman AVM'deki iki kayıt da öyle. Lukoil Bandırma ile Astorşarj Akaryakıt aynı node'dadır. Senaryo A'da p = 18 alınır.
+
+Yola yakın ama node'a 300 m'den uzak olduğu için eski kuralda atılan, yeni kuralda tutulan kayıtlar:
+
+| İstasyon | Yola (m) | Node'a (m) |
+|---|---|---|
+| ŞRJ/6633 Toyota Plaza Altan | 24 | 811 |
+| ŞRJ/19632 Lukoil Bandırma | 33 | 301 |
+| ŞRJ/20522 Astorşarj Bandırma Akaryakıt | 51 | 329 |
+| ŞRJ/22254 BANÜ Spor Salonu | 272 | 359 |
+
+`stations.csv` 18 Aralık 2026 snapshot'ıyla yeniden üretildi (Türkiye geneli 17.406 kayıt). Bandırma'daki sayılar 15 Aralık'la aynıdır (24 → 23 → 22). 15 Aralık'tan beri var olan 18 satır da birebir aynıdır.
 
 ### 2.3 Nüfus (Meta, High Resolution Population Density Maps)
 Kaynak: Meta Data for Good, High Resolution Population Density Maps, Türkiye 2020, HDX (CC BY 4.0). Plandaki WorldPop'un dosya sunucusuna erişilemediği için bu kaynak kullanıldı. Veri, Türkiye'yi yaklaşık 30 m'lik karelere bölüp her karedeki tahmini kişi sayısını verir. Bandırma ilçe poligonuyla kesilen dosya (`bandirma_pop_meta_2020_ilce.csv`: lat, lon, population) 33.547 nokta ve 155.462 kişi içerir.
