@@ -13,7 +13,9 @@ DATA_PROCESSED = ROOT / "data" / "processed"
 OUTPUTS = ROOT / "outputs"
 FIGURES = OUTPUTS / "figures"
 MAPS = OUTPUTS / "maps"
-STREET_MAP = "data/street_map.graphml"
+GRAPH_RAW = DATA_PROCESSED / "graph_raw.graphml"  # full drive network (T1)
+GRAPH = DATA_PROCESSED / "graph.graphml"  # largest SCC with centralities and poi_score (T1)
+POI_FILE = DATA_RAW / "pois_20261215.geojson"  # T2 output
 
 # --- Place and coordinate systems ---
 PLACE = "Bandırma, Balıkesir, Türkiye"
