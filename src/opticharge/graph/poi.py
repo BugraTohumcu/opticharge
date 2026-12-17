@@ -1,9 +1,7 @@
 import opticharge.config as cg
 from opticharge.graph.load import load_graph 
 import math
-import opticharge.utils.graph_summary as gs
 import geopandas as gpd
-import osmnx as ox
 
 def euclidean_distance(xi:float, yi:float, xj:float, yj:float) -> float:
     """
@@ -36,7 +34,11 @@ def gaussian_decay(d: float, sigma: float) -> float:
 
     return f;
 
-def compute_poi_score(distance: float, category:str, sigma:float = cg.SIGMA) -> float:
+def compute_poi_score(
+        distance: float, 
+        category:str, 
+        sigma:float = cg.SIGMA
+) -> float:
     """
         Sij = Wj * fG(dij) \n
         socre = weight * gaussian_decay
@@ -47,33 +49,23 @@ def compute_poi_score(distance: float, category:str, sigma:float = cg.SIGMA) -> 
 
     return score
 
+def compute_node_poi_score(
+    xi: float,
+    yi: float,
+    pois: gpd.GeoDataFrame,
+    sigma: float = cg.SIGMA
+) -> float:
 
-poi_file = cg.DATA_RAW / "pois_20261215.geojson"
-pois = gpd.read_file(poi_file)
+    poi_score = 0.0
 
-street_map = load_graph(cg.STREET_MAP)
+    for poi in pois.itertuples(index=False):
+        distance = euclidean_distance(
+            xi, yi,
+            poi.geometry.x, poi.geometry.y
+        )
 
-# x = longitude
-# y = lantitude
+        poi_score += compute_poi_score(
+            distance, poi.category, sigma
+        )
 
-# convert geometrises to CRS_METRIC system
-pois_metric = pois.to_crs(cg.CRS_METRIC)
-
-graph_metric = ox.projection.project_graph(
-    G= street_map,
-    to_crs=cg.CRS_METRIC
-)
-
-
-# get node attr xi yi
-for id, data in graph_metric.nodes(data=True):
-    print(f"id: {id} x: {data["x"]}, y: {data["y"]}")
-
-
-# get poi cordinate xj, yj
-point = pois.geometry.iloc[0]
-
-print(graph_metric.graph["crs"])
-print(pois_metric.crs)
-print(pois_metric.head())
-
+    return poi_score

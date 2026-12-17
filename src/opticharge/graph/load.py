@@ -13,5 +13,5 @@ import osmnx as ox
 def load_graph(path: Path):
     return ox.load_graphml(
         path,
-        node_dtypes={"degree_c": float, "betweenness_c": float, "closeness_c": float},
+        node_dtypes={"degree_c": float, "betweenness_c": float, "closeness_c": float, "poi_score": float},
     )
