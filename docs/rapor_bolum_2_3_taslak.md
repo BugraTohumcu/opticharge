@@ -1,31 +1,60 @@
 # Rapor taslağı: §2 Veri ve §3 Ağ modeli
 
-_Taslak. `[BEKLİYOR]` işaretli yerler gerçek veri gelince doldurulur. Sayılar 15 Aralık 2026 snapshot'ından ve T1 graph'ından (17 Aralık, travel_time ağırlıklı SCC) hesaplandı._
+_§2 son hali (Mustafa + Cumhur, 18 Aralık 2026). Sayılar T1 graph'ından (17 Aralık, `travel_time` ağırlıklı SCC) hesaplandı._
 
 ## 2. Veri
 
-### 2.1 Yol ağı ve POI (OpenStreetMap)
-Yol ağı `osmnx` ile "Bandırma, Balıkesir, Türkiye" için `network_type="drive"` olarak alındı. POI'ler beş kategoride toplandı: AVM/market (`shop=supermarket|mall`), otopark (`amenity=parking`), hastane, benzinlik, okul. Alan nesneleri (poligon) EPSG:32635'te `representative_point` ile noktaya çevrildi. Toplam 546 POI: otopark 262, AVM/market 141, okul 106, benzinlik 31, hastane 6 (15 Aralık 2026 sorgusu).
+Çalışmada üç dış kaynak kullanıldı: yol ağı ve POI'ler için OpenStreetMap, mevcut şarj istasyonları için EPDK, nüfus için Meta'nın yüksek çözünürlüklü nüfus haritası. Ham dosyaların adında indirme tarihi bulunur. Bütün metrik işlemler (buffer, mesafe, kırpma) EPSG:32635 (UTM 35N) ile yapıldı, dosyalarda EPSG:4326 ile saklandı.
 
-### 2.2 Mevcut şarj istasyonları (EPDK)
-Kaynak: EPDK açık REST servisi `https://apigateway.epdk.gov.tr/sarjIstasyonlari` (GET, JSON gövde `{}`, token yok). Parametresiz sorgu saatte bir kez yapılabildiği için 15 Aralık 2026'da tek seferde alınan ham yanıt (17.394 kayıt) saklandı ve tüm analizler bu snapshot üzerinden yapıldı.
+| Veri | Kaynak | Tarih | Lisans | Dosya |
+|---|---|---|---|---|
+| Yol ağı | OpenStreetMap, OSMnx 2.x | 17 Aralık 2026 | ODbL 1.0 | `processed/graph.graphml` |
+| POI | OpenStreetMap, OSMnx 2.x | 15 Aralık 2026 | ODbL 1.0 | `raw/pois_20261215.geojson` |
+| Şarj istasyonları | EPDK şarj istasyonları servisi | 15 ve 18 Aralık 2026 | EPDK | `processed/stations.csv` |
+| Nüfus | Meta Data for Good, HRSL Türkiye (HDX) | 2020 tahmini | CC BY 4.0 | `raw/bandirma_pop_meta_2020_ilce.csv` |
+| Nüfus sağlaması | TÜİK ADNKS | 31 Aralık 2025 | | |
 
-Bandırma'ya indirgeme: adreste "Bandırma / Balıkesir" geçen 24 kayıt kaldı. Bunlardan ŞRJ/9124'ün adresi Bandırma, koordinatı Balıkesir merkezinde (39.708, 27.969) olduğu için ilçe poligonu dışında kalıp dışlandı. Kalan 23 kaydın 22'si halka açık, 1'i özel.
+### 2.1 Yol ağı (OpenStreetMap)
 
-İstasyonlar en yakın yol node'una bağlandı. Bir istasyonun tutulup tutulmayacağına node'a değil **yola** olan uzaklığa bakıldı: en yakın yol kenarına 300 m'den uzak olanlar dışlandı (`SNAP_MAX_M`, EPSG:32635'te ölçülür). Sebebi şu: node'lar kavşaklardır ve şehirlerarası yollarda kavşaklar seyrektir. Node'a uzaklık kullanılsaydı yolun hemen kenarındaki istasyonlar da atılırdı. Örneğin Toyota Plaza Altan (ŞRJ/6633) yola 24 m, ama en yakın kavşağa 811 m uzaktadır. Node'a uzaklıkla 300 m kuralı 22 halka açık kayıttan 5'ini atıp 15 tekil node bırakıyordu. Yola uzaklıkla yalnızca BANÜ Merkezi Derslik (ŞRJ/22253) düşer: kampüs içindedir, kampüs yolları sürüş ağında yoktur ve yola 442 m uzaktadır. Bu kaydın node'u, kampüsteki diğer iki istasyonun node'uyla aynıdır. Bu yüzden tekil node sayısı değişmez.
+Yol ağı OSMnx ile "Bandırma, Balıkesir, Türkiye" sınırı için `network_type="drive"` olarak indirildi, yani sadece araçla girilebilen yollar alındı. Her kenara OSM'deki hız (yoksa yol tipine göre tahmin) ve buradan geçiş süresi (`travel_time`, saniye) eklendi. Graph'ın yapısı, bileşenleri ve metrikleri §3'te anlatılıyor.
+
+### 2.2 İlgi noktaları (POI)
+
+POI'ler OSM'den beş kategoride toplandı. Kategoriler, şarjın 30–60 dakika sürmesi göz önüne alınarak insanların aracını uzun süre park ettiği yerlerden seçildi. Ağırlıklar bu kalma süresine göre verildi ve skorda kullanılır (§4).
+
+| Kategori | OSM etiketi | Ağırlık | Gerekçe | Sayı |
+|---|---|---|---|---|
+| Otopark | `amenity=parking` | 3 | Araç saatlerce park halinde | 262 |
+| AVM / market | `shop=supermarket`, `shop=mall` | 3 | Uzun kalınıyor | 141 |
+| Okul | `amenity=school` | 1 | Veli aracı bırakıp çıkıyor | 106 |
+| Benzinlik | `amenity=fuel` | 2 | Araç sahipleri zaten geliyor, ama kısa duruyor | 31 |
+| Hastane | `amenity=hospital` | 2 | Ziyaretçi ve çalışan uzun kalıyor, acil gelen şarjı düşünmüyor | 6 |
+| **Toplam** | | | | **546** |
+
+Her kategori ayrı bir `features_from_place` sorgusuyla çekildi. OSM'de bir yer nokta (node, 197 kayıt), alan (way, 345) ya da çok parçalı alan (relation, 4) olarak işaretlenmiş olabilir. Alanlar noktaya çevrildi. Bunun için centroid yerine `representative_point` kullanıldı, çünkü L biçimli bir otoparkın centroid'i otoparkın dışına düşebilir, `representative_point` ise her zaman alanın içinde kalır. Aynı OSM nesnesi aynı kategoride iki kez gelirse tek kayıt tutuldu. 546 POI'nin 544'ü yol ağının kapsadığı alanın (node'ların dışbükey zarfı + 300 m) içindedir.
+
+Hastane sayısı düşüktür (6). Planda hastane hiç çıkmazsa `amenity=clinic` etiketinin eklenmesi öngörülüyordu. 6 kayıt geldiği için etiket listesi değiştirilmedi.
+
+### 2.3 Mevcut şarj istasyonları (EPDK)
+
+**Servis.** EPDK'nın açık REST servisi `https://apigateway.epdk.gov.tr/sarjIstasyonlari` kullanıldı. İstek `GET` ile ve JSON gövdeyle yapılır. Gövde `{}` verilirse Türkiye'deki bütün istasyonlar döner. Token istenmez. Servisin il veya ilçe filtresi yoktur, bu yüzden bütün kayıtlar çekilip yerelde filtrelendi. Parametresiz sorgu saatte bir kez yapılabildiği için ham cevap dosyaya kaydedildi ve sonraki bütün çalıştırmalar bu dosyayı kullandı. (Kullanıcı adı ve şifre isteyen `lisansws.epdk.gov.tr` servisi sadece lisanslı işletmeciler içindir, kullanılmadı.)
+
+Her kayıttan şu alanlar alındı: istasyon numarası, adı, işletmeci, hizmet şekli (halka açık / özel), adres, enlem, boylam ve soket listesi (tip, tür, güç). Soketlerden istasyonun soket sayısı, en yüksek gücü (kW) ve DC soketi olup olmadığı çıkarıldı.
+
+**Bandırma'ya indirgeme.** 15 Aralık 2026 snapshot'ında Türkiye genelinde 17.394 kayıt vardır. Adresinde "Bandırma / Balıkesir" geçen kayıtlar alındı (büyük/küçük harf ve noktalı/noktasız i farkına duyarsız). Bu, "Bandırma Caddesi" gibi başka ilçelerdeki adresleri dışarıda bırakır ve 24 kayıt bırakır. Sonra noktanın Bandırma ilçe poligonunun içinde olup olmadığına bakıldı. ŞRJ/9124'ün (Yücel Et) adresi Bandırma'dır, ama koordinatı Balıkesir merkezindedir (39,708, 27,969). Kayıttaki koordinat hatalı olduğu için dışlandı. Kalan 23 kaydın 22'si halka açık, 1'i özeldir.
+
+**Node'a bağlama.** Her istasyon en yakın yol node'una bağlandı. Bir istasyonun tutulup tutulmayacağına node'a değil **yola** olan uzaklığa bakıldı: en yakın yol kenarına 300 m'den uzak olanlar dışlandı (`SNAP_MAX_M`). Sebebi şu: node'lar kavşaklardır ve şehirlerarası yollarda kavşaklar seyrektir. Node'a uzaklık kullanılsaydı yolun hemen kenarındaki istasyonlar da atılırdı. Örneğin Toyota Plaza Altan (ŞRJ/6633) yola 24 m, ama en yakın kavşağa 811 m uzaktadır. Node'a uzaklıkla 300 m kuralı 22 halka açık kayıttan 5'ini atıp 15 tekil node bırakıyordu. Yola uzaklıkla yalnızca BANÜ Merkezi Derslik (ŞRJ/22253) düşer: kampüs içindedir, kampüs yolları sürüş ağında yoktur ve yola 442 m uzaktadır. Bu kaydın node'u, kampüsteki diğer iki istasyonun node'uyla aynıdır. Bu yüzden tekil node sayısı değişmez.
 
 | Adım | Kayıt |
 |---|---|
-| Türkiye geneli | 17.394 |
+| Türkiye geneli (15 Aralık) | 17.394 |
 | Adres süzgeci (Bandırma / Balıkesir) | 24 |
 | İlçe poligonu içi | 23 |
 | Halka açık | 22 |
 | Yola ≤ 300 m (halka açık) | 21 |
 | Tekil node (halka açık) | 18 |
 
-Birden fazla istasyon aynı node'a düşebilir: BANÜ Rektörlük ile BANÜ ATM aynı node'dadır, Liman AVM'deki iki kayıt da öyle. Lukoil Bandırma ile Astorşarj Akaryakıt aynı node'dadır. Senaryo A'da p = 18 alınır.
-
-Yola yakın ama node'a 300 m'den uzak olduğu için eski kuralda atılan, yeni kuralda tutulan kayıtlar:
+Yola yakın ama node'a 300 m'den uzak olduğu için node kuralında atılacak, yol kuralında tutulan kayıtlar:
 
 | İstasyon | Yola (m) | Node'a (m) |
 |---|---|---|
@@ -34,16 +63,30 @@ Yola yakın ama node'a 300 m'den uzak olduğu için eski kuralda atılan, yeni k
 | ŞRJ/20522 Astorşarj Bandırma Akaryakıt | 51 | 329 |
 | ŞRJ/22254 BANÜ Spor Salonu | 272 | 359 |
 
-`stations.csv` 18 Aralık 2026 snapshot'ıyla yeniden üretildi (Türkiye geneli 17.406 kayıt). Bandırma'daki sayılar 15 Aralık'la aynıdır (24 → 23 → 22). 15 Aralık'tan beri var olan 18 satır da birebir aynıdır.
+Birden fazla istasyon aynı node'a düşebilir. BANÜ Rektörlük ile BANÜ ATM aynı node'dadır, Liman AVM'deki iki kayıt da öyle. Lukoil Bandırma ile Astorşarj Akaryakıt da aynı node'dadır. Modellerde bir node'da istasyon ya vardır ya yoktur, bu yüzden mevcut durum **18 tekil node** ile temsil edilir ve Senaryo A'da p = 18 alınır. Özel istasyon (ŞRJ/4808) `stations.csv`'de durur, ama modellere girmez.
 
-### 2.3 Nüfus (Meta, High Resolution Population Density Maps)
-Kaynak: Meta Data for Good, High Resolution Population Density Maps, Türkiye 2020, HDX (CC BY 4.0). Plandaki WorldPop'un dosya sunucusuna erişilemediği için bu kaynak kullanıldı. Veri, Türkiye'yi yaklaşık 30 m'lik karelere bölüp her karedeki tahmini kişi sayısını verir. Bandırma ilçe poligonuyla kesilen dosya (`bandirma_pop_meta_2020_ilce.csv`: lat, lon, population) 33.547 nokta ve 155.462 kişi içerir.
+**Snapshot tarihi.** `stations.csv` 18 Aralık 2026 snapshot'ıyla yeniden üretildi (Türkiye geneli 17.406 kayıt). Bandırma'daki sayılar 15 Aralık'la aynıdır (24 → 23 → 22). Önceki `stations.csv`'de bulunan 18 kayıt bütün alanlarıyla aynıdır.
 
-Yol ağının dışındaki nüfusun kenardaki düğümlere yazılmaması için düğümlerin dışbükey zarfı + 300 m dışında kalan noktalar atıldı (EPSG:32635). Kalan: 32.623 nokta, 152.955 kişi.
+### 2.4 Nüfus
 
-İki ayrı nüfus değişkeni vardır: `population` (düğüm çevresindeki 300 m içindeki toplam, sadece skorda; daireler çakıştığı için aynı kişi birkaç düğümde sayılır) ve `demand_pop` (her nokta en yakın tek düğüme atanır, toplamı kırpılmış noktaların toplamına eşittir: 152.955; optimizasyonda talep olarak kullanılır).
+**Kaynak.** Planda WorldPop'un 100 m'lik Türkiye haritası öngörülmüştü. WorldPop'un dosya sunucusuna erişilemediği için yerine Meta Data for Good'un High Resolution Population Density Maps (HRSL) Türkiye 2020 verisi kullanıldı (HDX üzerinden, CC BY 4.0). Bu veri her biri yaklaşık 30 m × 30 m (1 açı saniyesi) olan karelerde tahmini kişi sayısını verir, yani WorldPop'tan daha incedir. Veri nokta tablosu olarak geldi (enlem, boylam, kişi). Bandırma ilçe poligonuyla kesilen dosyada 33.547 nokta ve 155.462 kişi vardır.
 
-Sağlama: TÜİK ADNKS 2025 Bandırma ilçe nüfusu 169.476'dır (basın aktarımı). `demand_pop` toplamı (152.955) bunun %90'ıdır. Fark, verinin 2020 tahmini olmasından ve yol ağı çevresi dışında kalan noktaların atılmasından kaynaklanabilir. Veri TÜİK'e göre ölçeklenmemiştir.
+**Yol ağına göre kırpma.** Yol ağının uzağındaki nüfus, kenardaki node'lara yazılıp onları olduğundan kalabalık göstermesin diye node'ların dışbükey zarfının 300 m dışında kalan noktalar atıldı. Kalan: 32.623 nokta, 152.955 kişi.
+
+**İki ayrı nüfus değişkeni.**
+- `population`: node'un 300 m çevresindeki toplam nüfus. Sadece skorda kullanılır. Daireler üst üste bindiği için aynı kişi birkaç node'da sayılır. Node başına ortalama 804 kişi, en çok 1.585 kişidir.
+- `demand_pop`: her nüfus noktası en yakın **tek** node'a atanır. Böylece her kişi bir kez sayılır ve toplam, kırpılmış nüfusa eşit çıkar (152.955). P-Median ve MCLP bunu talep olarak kullanır. Node başına ortalama 57 kişidir.
+
+`population` optimizasyonda kullanılsaydı Bandırma'nın nüfusu birkaç kat çıkardı; iki değişkenin ayrı tutulmasının sebebi budur.
+
+**TÜİK ile sağlama.** TÜİK Adrese Dayalı Nüfus Kayıt Sistemi'ne (ADNKS) göre Bandırma ilçesinin 31 Aralık 2025 nüfusu 169.476'dır (sonuçlar 9 Şubat 2026'da yayımlandı). `demand_pop` toplamı (152.955) bunun %90'ıdır. Farkın iki sebebi vardır: Meta verisi 2020 tahminidir ve yol ağının çevresi dışındaki noktalar atılmıştır. Nüfus TÜİK'e göre ölçeklenmedi. Bütün node'lar aynı katsayıyla çarpılacağı için ölçekleme seçilen yerleri değiştirmezdi; sadece kapsanan kişi sayıları büyürdü. Kapsama yüzde olarak verildiği için bu fark sonuçları etkilemez.
+
+### 2.5 Veriyle ilgili kısıtlar
+
+- **OSM eksik olabilir.** Özellikle küçük otoparklar ve marketler işaretlenmemiş olabilir. Eksik POI, bulunduğu node'un skorunu düşürür.
+- **EPDK kayıtlarında hata var.** Bandırma'da bir kaydın koordinatı yanlıştır (ŞRJ/9124). Diğer kayıtların koordinatları ancak node'a bağlanabildikleri ölçüde kontrol edilebildi.
+- **Nüfus 2020 tahminidir** ve yerleşik nüfusu gösterir. Talep, elektrikli araç sahibi sayısını değil yerleşik nüfusu temsil eder. Mahalle bazında elektrikli araç verisi yoktur.
+- **Hız verisi** OSM'de yazan ya da yol tipine göre tahmin edilen hızlardır; trafik ve yoğun saat hesaba katılmadı.
 
 ## 3. Ağ modeli ve temel metrikler
 
