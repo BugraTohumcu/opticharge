@@ -16,6 +16,8 @@ MAPS = OUTPUTS / "maps"
 GRAPH_RAW = DATA_PROCESSED / "graph_raw.graphml"  # full drive network (T1)
 GRAPH = DATA_PROCESSED / "graph.graphml"  # largest SCC with centralities and poi_score (T1)
 POI_FILE = DATA_RAW / "pois_20261215.geojson"  # T2 output
+POPULATION_NODES = DATA_PROCESSED / "population_nodes.csv"  # T4 output
+NODES_CSV = DATA_PROCESSED / "nodes.csv"  # T5 output: one row per node, all features
 
 # --- Place and coordinate systems ---
 PLACE = "Bandırma, Balıkesir, Türkiye"
